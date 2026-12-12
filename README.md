@@ -19,8 +19,8 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Actions:** navigation (Google Maps' saved Home/Work too; Maps for cars needs the "Saved Home and Work" patch from [byd-app-morphe-patches](https://github.com/darkfakinaway69/byd-app-morphe-patches) 1.5.0+).
 - **Google Search answers** with sources, and **attachments** from a built-in photo/file picker.
 - **Steering-wheel button** (single press, double press or press and hold) and default assistant, even on units that hide those settings (one-time ADB permission).
-- **Something wrong?** Settings â€º Troubleshooting â€º Save log file, then send the file from the Download folder.
-- **Languages:** English, EspaÃ±ol, Ð ÑƒÑÑÐºÐ¸Ð¹, ç®€ä½“ä¸­æ–‡, PortuguÃªs (Brasil), à¹„à¸—à¸¢. Want yours? Open an issue.
+- **Something wrong?** Settings › Troubleshooting › Save log file, then send the file from the Download folder.
+- **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย. Want yours? Open an issue.
 - **Materials Style: easter egg**
 
 ## Future Plans
@@ -35,16 +35,16 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 4. **BYD DiLink: untick the app under Disable Autostart. DON'T FORGET TO DO THIS AFTER EVERY UPDATE OR ELSE BUTTON WILL STOP WORKING.**
 
 ## Reading answers aloud
-Settings â€º Assistant â€º Voice: **Automatic** (default), **This device's voice**, or **Gemini's voice** (needs no voice
+Settings › Assistant › Voice: **Automatic** (default), **This device's voice**, or **Gemini's voice** (needs no voice
 app, but is slower and uses your API key). No voice app? Try RHVoice or SherpaTTS (F-Droid), or
 [google-tts-microg](https://github.com/fangkampanat/google-tts-microg).
 
 ## Music
-Music gets quieter while the assistant talks. Pick your music app in Settings â€º Apps; Spotify and others just work.
+Music gets quieter while the assistant talks. Pick your music app in Settings › Apps; Spotify and others just work.
 
 With the **Assistant autoplay** patch from [byd-app-morphe-patches](https://github.com/darkfakinaway69/byd-app-morphe-patches), songs play in the background with a "now playing" card, like Gemini.
 - **YouTube Music:** with the patch, plays in the background. Without it, YouTube Music opens and plays.
-- **Spotify:** with the patch (1.16.13+), plays in the background. Without it, Spotify opens and plays.
+- **Spotify:** with the patch (1.16.13+), plays in the background. Without it, Spotify opens and plays. **DOESNT WORK YET**
 - **Apple Music:** no patch yet. Apple Music opens and plays.
 
 ## For patch makers
@@ -54,7 +54,7 @@ If background play isn't possible, the app sends `MEDIA_PLAY_FROM_SEARCH` to You
 - `com.overlay.byd.destroyer.assistant.extra.CALLER` = `com.overlay.byd.destroyer.assistant`.
 
 ## Credits
-- Google Sans font: SIL OFL 1.1 Â· Material Symbols: Apache 2.0
+- Google Sans font: SIL OFL 1.1 · Material Symbols: Apache 2.0
 - Button access idea: [kangrio/Assistant](https://github.com/kangrio/Assistant) (MIT)
 
 Not affiliated with Google. "Gemini" is a trademark of Google LLC.
