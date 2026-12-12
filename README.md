@@ -2,13 +2,15 @@
 A Gemini voice assistant that pops up over any screen, like the stock Gemini overlay, using your own free Gemini API
 key. Made for Android 10+ devices **without Google services**. Tested on a BYD Destroyer 05 (DiLink 3.0, Android 10).
 
-![Neural look, AMOLED black, on a car screen](docs/screenshots/car_neural-4.png)
-
-![Material look on a car screen](docs/screenshots/car_material-4.png)
+![Neural look playing a song, with the now playing card](docs/screenshots/neural_music-5.webp)
 
 <p>
-  <img src="docs/screenshots/neural_amoled-4.png" width="45%" alt="Neural, AMOLED black">
-  <img src="docs/screenshots/material-4.png" width="45%" alt="Material">
+  <img src="docs/screenshots/neural_ask-5.webp" width="45%" alt="Neural, ready to listen">
+  <img src="docs/screenshots/neural_answer-5.webp" width="45%" alt="Neural, with an answer">
+</p>
+<p>
+  <img src="docs/screenshots/material_ask-5.webp" width="45%" alt="Material, ready to listen">
+  <img src="docs/screenshots/material_answer-5.webp" width="45%" alt="Material, with an answer">
 </p>
 
 ## Features
