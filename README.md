@@ -18,7 +18,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (Experimental, on by default). Optional follow-up listening (off by default).
 - **Minimize:** shrinks into a floating bubble that keeps working. Drag it onto the X to close.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
-- **Actions:** navigation (Google Maps' saved Home/Work too; Maps for cars needs the "Saved Home and Work" patch from [byd-app-morphe-patches](https://github.com/darkfakinaway69/byd-app-morphe-patches) 1.5.0+).
+- **Actions:** navigation (Google Maps' saved Home/Work too; Maps for cars needs the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+).
 - **Google Search answers** with sources, and **attachments** from a built-in photo/file picker.
 - **Steering-wheel button** (single press, double press or press and hold) and default assistant, even on units that hide those settings (one-time ADB permission).
 - **Something wrong?** Settings › Troubleshooting › Save log file, then send the file from the Download folder.
@@ -44,7 +44,7 @@ app, but is slower and uses your API key). No voice app? Try RHVoice or SherpaTT
 ## Music
 Music gets quieter while the assistant talks. Pick your music app in Settings › Apps; Spotify and others just work.
 
-With the **Assistant autoplay** patch from [byd-app-morphe-patches](https://github.com/darkfakinaway69/byd-app-morphe-patches), songs play in the background with a "now playing" card, like Gemini.
+With the **Assistant autoplay** patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer), songs play in the background with a "now playing" card, like Gemini.
 - **YouTube Music:** with the patch, plays in the background. Without it, YouTube Music opens and plays.
 - **Spotify:** with the patch (1.16.13+), plays in the background. Without it, Spotify opens and plays. **DOESNT WORK YET**
 - **Apple Music:** no patch yet. Apple Music opens and plays.
