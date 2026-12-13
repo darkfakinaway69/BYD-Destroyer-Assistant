@@ -15,6 +15,8 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 
 ## Features
 - **Two looks:** Material or Neural (Based on Material 3 Expressive & Neural Expressive design).
+- **Themes:** Automatic, Light, Dark or AMOLED black, with 13 colors (Mono = black and white).
+- **Personality:** Default or GLaDOS (beta).
 - **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (Experimental, on by default). Optional follow-up listening (off by default).
 - **Minimize:** shrinks into a floating bubble that keeps working. Drag it onto the X to close.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
