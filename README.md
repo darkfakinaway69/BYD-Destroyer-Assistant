@@ -25,6 +25,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Actions:** navigation (Google Maps' saved Home/Work too; Maps for cars needs the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+).
 - **Google Search answers** with sources, and **attachments** from a built-in photo/file picker.
 - **Steering-wheel button** (single press, double press or press and hold) and default assistant, even on units that hide those settings (one-time ADB permission).
+- **Car controls (Beta, off by default):** temperature, fan, A/C, recirculation, airflow and defrost by voice. Needs the separate BYD Destroyer Services app. Tested on the BYD Destroyer 05 only.
 - **Something wrong?** Settings › Troubleshooting › Save log file, then send the file from the Download folder.
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย. Want yours? Open an issue.
 - **Materials Style: easter egg**
