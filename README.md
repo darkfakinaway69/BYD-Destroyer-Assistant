@@ -2,6 +2,8 @@
 A Gemini voice assistant that pops up over any screen, like the stock Gemini overlay, using your own free Gemini API
 key. Made for Android 10+ devices **without Google services**. Tested on a BYD Destroyer 05 (DiLink 3.0, Android 10).
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
+
 ![Neural look playing a song, with the now playing card](docs/screenshots/neural_music-5.webp)
 
 <p>
