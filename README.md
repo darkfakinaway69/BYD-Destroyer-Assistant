@@ -17,7 +17,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 
 ## Features
 - **Three looks:** Material or Neural (based on Material 3 Expressive & Neural Expressive), or Terminal (a small retro terminal window).
-- **Themes:** Automatic, Light, Dark or AMOLED black, with 13 colors (Mono = black and white).
+- **Themes:** Automatic, Light, Dark or AMOLED black (vivid colors on pure black), with 13 colors (Mono = black and white).
 - **Personality:** Default or GLaDOS (beta), with her own Terminal colors.
 - **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (Experimental, on by default). Optional follow-up listening (off by default).
 - **Minimize:** shrinks into a floating bubble that keeps working. Drag it onto the X to close.
