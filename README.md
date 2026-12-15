@@ -26,7 +26,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 ## Features
 - **Three looks:** Material or Neural (based on Material 3 Expressive & Neural Expressive), or Terminal (a small window that looks and acts like a real terminal; works with just a keyboard).
 - **Themes:** Automatic, Light, Dark or AMOLED black (vivid colors on pure black), with 11 colors (Mono = black and white). Pixel-style picker in Settings.
-- **Personality:** Default or GLaDOS (beta). Terminal colors: GLaDOS, Phosphor or Ice.
+- **Personality:** Default or GLaDOS (beta). Terminal variants: GLaDOS, Phosphor, Ice, CMD or PowerShell (looks like the Windows ones).
 - **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (on by default). Optional follow-up listening (off by default).
 - **Glow** (optional): only while it listens or thinks.
 - **Minimize:** shrinks into a floating bubble that keeps working. Drag it onto the X to close.
