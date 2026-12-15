@@ -15,7 +15,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
   <img src="docs/screenshots/material_answer-5.webp" width="45%" alt="Material, with an answer">
 </p>
 
-![Terminal look in its three colors: GLaDOS, Phosphor and Ice](docs/screenshots/terminal-7.webp)
+![Terminal look in its three colors: GLaDOS, Phosphor and Ice](docs/screenshots/terminal-8.webp)
 
 ![Settings › Appearance on a phone and in AMOLED black](docs/screenshots/appearance-6.webp)
 
