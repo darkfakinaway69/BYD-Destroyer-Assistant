@@ -15,17 +15,22 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
   <img src="docs/screenshots/material_answer-5.webp" width="45%" alt="Material, with an answer">
 </p>
 
+![Terminal look in its three colors: GLaDOS, Phosphor and Ice](docs/screenshots/terminal-6.webp)
+
+![Settings › Appearance on a phone and in AMOLED black](docs/screenshots/appearance-6.webp)
+
 ## Features
 - **Three looks:** Material or Neural (based on Material 3 Expressive & Neural Expressive), or Terminal (a small retro terminal window).
-- **Themes:** Automatic, Light, Dark or AMOLED black (vivid colors on pure black), with 13 colors (Mono = black and white).
-- **Personality:** Default or GLaDOS (beta), with her own Terminal colors.
-- **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (Experimental, on by default). Optional follow-up listening (off by default).
+- **Themes:** Automatic, Light, Dark or AMOLED black (vivid colors on pure black), with 11 colors (Mono = black and white). Pixel-style picker in Settings.
+- **Personality:** Default or GLaDOS (beta). Terminal colors: GLaDOS, Phosphor or Ice.
+- **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (on by default). Optional follow-up listening (off by default).
+- **Glow** (optional): only while it listens or thinks.
 - **Minimize:** shrinks into a floating bubble that keeps working. Drag it onto the X to close.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
 - **Actions:** navigation (Google Maps' saved Home/Work too; Maps for cars needs the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+).
 - **Google Search answers** with sources, and **attachments** from a built-in photo/file picker.
 - **Steering-wheel button** (single press, double press or press and hold) and default assistant, even on units that hide those settings (one-time ADB permission).
-- **Car controls (Beta, off by default):** temperature, fan, A/C, recirculation, airflow and defrost by voice. Needs the separate BYD Destroyer Services app. Tested on the BYD Destroyer 05 only.
+- **Car controls (off by default):** temperature, fan, A/C, recirculation, airflow and defrost (side mirrors too) by voice. Needs the separate [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) app. BYD Destroyer 05 only.
 - **Something wrong?** Settings › Troubleshooting › Save log file, then send the file from the Download folder.
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย. Want yours? Open an issue.
 - **Materials Style: easter egg**
