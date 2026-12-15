@@ -14,6 +14,10 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
   <img src="docs/screenshots/material_ask-5.webp" width="45%" alt="Material, ready to listen">
   <img src="docs/screenshots/material_answer-5.webp" width="45%" alt="Material, with an answer">
 </p>
+<p>
+  <img src="docs/screenshots/terminal_ask-1.webp" width="45%" alt="Terminal, just opened">
+  <img src="docs/screenshots/terminal_answer-1.webp" width="45%" alt="Terminal, with an answer">
+</p>
 
 ![Terminal look in its three colors: GLaDOS, Phosphor and Ice](docs/screenshots/terminal-8.webp)
 
