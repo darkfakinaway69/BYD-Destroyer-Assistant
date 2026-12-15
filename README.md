@@ -15,12 +15,12 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
   <img src="docs/screenshots/material_answer-5.webp" width="45%" alt="Material, with an answer">
 </p>
 
-![Terminal look in its three colors: GLaDOS, Phosphor and Ice](docs/screenshots/terminal-6.webp)
+![Terminal look in its three colors: GLaDOS, Phosphor and Ice](docs/screenshots/terminal-7.webp)
 
 ![Settings › Appearance on a phone and in AMOLED black](docs/screenshots/appearance-6.webp)
 
 ## Features
-- **Three looks:** Material or Neural (based on Material 3 Expressive & Neural Expressive), or Terminal (a small retro terminal window).
+- **Three looks:** Material or Neural (based on Material 3 Expressive & Neural Expressive), or Terminal (a small window that looks and acts like a real terminal; F1–F3 work on a keyboard).
 - **Themes:** Automatic, Light, Dark or AMOLED black (vivid colors on pure black), with 11 colors (Mono = black and white). Pixel-style picker in Settings.
 - **Personality:** Default or GLaDOS (beta). Terminal colors: GLaDOS, Phosphor or Ice.
 - **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (on by default). Optional follow-up listening (off by default).
