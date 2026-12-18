@@ -35,6 +35,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Glow** (optional): only while it listens or thinks.
 - **Minimize:** shrinks into a floating bubble that keeps working, in your style and color. Terminal has four to pick from. Drag it onto the X to close.
 - **App icon:** the X or the upright star, on your home screen and the bubble.
+- **Updates:** checks for a new version once a day, shows what's new and installs it when you tap Install (Settings › Updates). Turn on **Get test versions** for test versions too.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
 - **Actions:** navigation (Google Maps' saved Home/Work too; Maps for cars needs the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+).
 - **Google Search answers** with sources, and **attachments** from a built-in photo/file picker that matches your style.
