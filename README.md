@@ -33,7 +33,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Personality:** Default or GLaDOS (beta).
 - **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (on by default). Optional follow-up listening (off by default).
 - **Glow** (optional): only while it listens or thinks.
-- **Minimize:** shrinks into a floating bubble that keeps working, in your style and color. Terminal has four to pick from. Drag it onto the X to close.
+- **Minimize:** shrinks into a floating bubble that keeps working, in your style and color. Material and Neural have seven shapes (Cookie, Circle, Squircle, Sunny, Clover, Pill, Edge tab), Terminal four. Drag it onto the X to close.
 - **New look:** a night star app icon, and the same two stars as the logo, in your color (Nebula, purple-blue, by default).
 - **Updates:** checks for a new version once a day, shows what's new and installs it when you tap Install (Settings › Updates). Turn on **Get test versions** for test versions too.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
