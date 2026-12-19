@@ -37,17 +37,18 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **New look:** a night star app icon, and the same two stars as the logo, in your color (Nebula, purple-blue, by default).
 - **Updates:** checks for a new version once a day, shows what's new and installs it when you tap Install (Settings › Updates). Turn on **Get test versions** for test versions too.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
-- **Actions:** navigation (Google Maps' saved Home/Work too; Maps for cars needs the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer).
+- **Actions:** navigation (Google Maps' saved Home/Work too; Maps for cars needs the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+).
 - **Google Search answers** with sources, and **attachments** from a built-in photo/file picker that matches your style.
 - **Steering-wheel button** (single press, double press or press and hold) and default assistant, even on units that hide those settings (one-time ADB permission).
+- **Wake word (off by default):** say "Hey Jarvis" (or import your own openWakeWord model) to open the assistant. Listens on the device only ([openWakeWord](https://github.com/dscripka/openWakeWord) models, CC BY-NC-SA 4.0).
 - **Car controls (off by default):** temperature, fan, A/C, recirculation, airflow and defrost (side mirrors too) by voice. Needs the separate [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) app. BYD Destroyer 05 only.
 - **Something wrong?** Settings › Troubleshooting › Save log file, then send the file from the Download folder.
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย. Want yours? Open an issue.
-- **Materials Style: easter egg**
 
 ## Future Plans
-1. Wakeword.
-2. New styles.
+1. Add spotify (byd multi patcher) support.
+2. Better app icon
+3. Please do suggest.
 
 ## Setup
 1. Install the APK.
