@@ -71,11 +71,28 @@ With the **Assistant autoplay** patch from [google-maps-automotive-for-byd-destr
 - **Spotify:** with the patch (1.16.13+), plays in the background. Without it, Spotify opens and plays. **DOESNT WORK YET**
 - **Apple Music:** no patch yet. Apple Music opens and plays.
 
-## For patch makers
-If background play isn't possible, the app sends `MEDIA_PLAY_FROM_SEARCH` to YouTube Music with these extras:
-- `com.overlay.byd.destroyer.assistant.extra.AUTOPLAY` = `true`: play the top result.
-- `com.overlay.byd.destroyer.assistant.extra.BACKGROUND` = `true`: don't stay on screen once it plays.
-- `com.overlay.byd.destroyer.assistant.extra.CALLER` = `com.overlay.byd.destroyer.assistant`.
+## Make a patch for your music app
+Apple Music, Deezer, Tidal or any other player can play songs straight from the assistant with a small patch.
+
+1. Pick the app in Settings › Apps › Music app. It's listed if it opens for "play from search" (`android.media.action.MEDIA_PLAY_FROM_SEARCH`); most music apps do.
+2. When you ask for a song, the assistant sends that intent to the app with:
+   - `SearchManager.QUERY` (`query`): what to play, e.g. "Bohemian Rhapsody Queen".
+   - `com.overlay.byd.destroyer.assistant.extra.AUTOPLAY` = `true`: play the top result right away instead of showing the search.
+   - `com.overlay.byd.destroyer.assistant.extra.BACKGROUND` = `true`: once it plays, leave the screen so what was open before shows again.
+   - `com.overlay.byd.destroyer.assistant.extra.CALLER` = `com.overlay.byd.destroyer.assistant`: who asked (for your logs).
+3. In your patch, where the app receives that intent:
+   ```kotlin
+   val query = intent.getStringExtra(SearchManager.QUERY)
+   if (intent.getBooleanExtra("com.overlay.byd.destroyer.assistant.extra.AUTOPLAY", false)) {
+       // search for query and start the first result
+   }
+   if (intent.getBooleanExtra("com.overlay.byd.destroyer.assistant.extra.BACKGROUND", false)) {
+       // once the song plays: activity.moveTaskToBack(true)
+   }
+   ```
+   Without a patch the app simply ignores the extras and opens its search.
+
+Working examples: the "Assistant autoplay" patches for YouTube Music and Spotify in [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer). Playing with no screen at all (and the "now playing" card) works only with those two for now. Made a patch for another app? Open an issue.
 
 ## Credits
 - Google Sans font: SIL OFL 1.1 · Material Symbols: Apache 2.0
