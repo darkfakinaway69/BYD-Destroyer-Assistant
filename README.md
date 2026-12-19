@@ -46,9 +46,8 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย. Want yours? Open an issue.
 
 ## Future Plans
-1. Add spotify (byd multi patcher) support.
-2. Better app icon
-3. Please do suggest.
+1. Wakeword
+2. New assistant styles
 
 ## Setup
 1. Install the APK.
