@@ -6,25 +6,25 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
-| **Neural** | <img src="docs/screenshots/neural_listening-9.webp" alt="Neural, listening"> | <img src="docs/screenshots/neural_answered-9.webp" alt="Neural, with an answer"> | <img src="docs/screenshots/neural_picker-9.webp" alt="Neural, file picker"> |
-| **Material** | <img src="docs/screenshots/material_listening-9.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-9.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-9.webp" alt="Material, file picker"> |
-| **Terminal<br>GLaDOS** | <img src="docs/screenshots/terminal_glados_listening-9.webp" alt="Terminal GLaDOS, listening"> | <img src="docs/screenshots/terminal_glados_answered-9.webp" alt="Terminal GLaDOS, with an answer"> | <img src="docs/screenshots/terminal_glados_picker-9.webp" alt="Terminal GLaDOS, file picker"> |
+| **Neural** | <img src="docs/screenshots/neural_listening-10.webp" alt="Neural, listening"> | <img src="docs/screenshots/neural_answered-10.webp" alt="Neural, with an answer"> | <img src="docs/screenshots/neural_picker-10.webp" alt="Neural, file picker"> |
+| **Material** | <img src="docs/screenshots/material_listening-10.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-10.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-10.webp" alt="Material, file picker"> |
+| **Terminal<br>GLaDOS** | <img src="docs/screenshots/terminal_glados_listening-10.webp" alt="Terminal GLaDOS, listening"> | <img src="docs/screenshots/terminal_glados_answered-10.webp" alt="Terminal GLaDOS, with an answer"> | <img src="docs/screenshots/terminal_glados_picker-10.webp" alt="Terminal GLaDOS, file picker"> |
 
 <details>
 <summary><b>More Terminal variants:</b> Phosphor green, Ice, CMD, PowerShell</summary>
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
-| **Phosphor green** | <img src="docs/screenshots/terminal_phosphor_listening-9.webp" alt="Phosphor green, listening"> | <img src="docs/screenshots/terminal_phosphor_answered-9.webp" alt="Phosphor green, with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-9.webp" alt="Phosphor green, file picker"> |
-| **Ice** | <img src="docs/screenshots/terminal_ice_listening-9.webp" alt="Ice, listening"> | <img src="docs/screenshots/terminal_ice_answered-9.webp" alt="Ice, with an answer"> | <img src="docs/screenshots/terminal_ice_picker-9.webp" alt="Ice, file picker"> |
-| **CMD** | <img src="docs/screenshots/terminal_mono_listening-9.webp" alt="CMD, listening"> | <img src="docs/screenshots/terminal_mono_answered-9.webp" alt="CMD, with an answer"> | <img src="docs/screenshots/terminal_mono_picker-9.webp" alt="CMD, file picker"> |
-| **PowerShell** | <img src="docs/screenshots/terminal_shell_listening-9.webp" alt="PowerShell, listening"> | <img src="docs/screenshots/terminal_shell_answered-9.webp" alt="PowerShell, with an answer"> | <img src="docs/screenshots/terminal_shell_picker-9.webp" alt="PowerShell, file picker"> |
+| **Phosphor green** | <img src="docs/screenshots/terminal_phosphor_listening-10.webp" alt="Phosphor green, listening"> | <img src="docs/screenshots/terminal_phosphor_answered-10.webp" alt="Phosphor green, with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-10.webp" alt="Phosphor green, file picker"> |
+| **Ice** | <img src="docs/screenshots/terminal_ice_listening-10.webp" alt="Ice, listening"> | <img src="docs/screenshots/terminal_ice_answered-10.webp" alt="Ice, with an answer"> | <img src="docs/screenshots/terminal_ice_picker-10.webp" alt="Ice, file picker"> |
+| **CMD** | <img src="docs/screenshots/terminal_mono_listening-10.webp" alt="CMD, listening"> | <img src="docs/screenshots/terminal_mono_answered-10.webp" alt="CMD, with an answer"> | <img src="docs/screenshots/terminal_mono_picker-10.webp" alt="CMD, file picker"> |
+| **PowerShell** | <img src="docs/screenshots/terminal_shell_listening-10.webp" alt="PowerShell, listening"> | <img src="docs/screenshots/terminal_shell_answered-10.webp" alt="PowerShell, with an answer"> | <img src="docs/screenshots/terminal_shell_picker-10.webp" alt="PowerShell, file picker"> |
 
 </details>
 
 **Settings**, in Material, Neural and Terminal:
 
-![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-9.webp)
+![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-10.webp)
 
 ## Features
 - **Three looks:** Material or Neural (based on Material 3 Expressive & Neural Expressive), or Terminal (a small window that looks and acts like a real terminal; works with just a keyboard).
