@@ -68,8 +68,7 @@ Music gets quieter while the assistant talks. Pick your music app in Settings â€
 
 With the **Assistant autoplay** patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer), songs play in the background with a "now playing" card, like Gemini.
 - **YouTube Music:** with the patch, plays in the background. Without it, YouTube Music opens and plays.
-- **Spotify:** with the patch (1.16.13+), plays in the background. Without it, Spotify opens and plays. **DOESNT WORK YET**
-- **Apple Music:** no patch yet. Apple Music opens and plays.
+- **Spotify:** with the patch (1.16.13+), plays in the background. Without it, Spotify opens and plays. **NOT YET TESTED**
 
 ## Make a patch for your music app
 Apple Music, Deezer, Tidal or any other player can play songs straight from the assistant with a small patch.
