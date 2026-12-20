@@ -33,7 +33,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 
 ## Features
 - **Three looks:** Material or Neural (based on Material 3 Expressive & Neural Expressive), or Terminal (a small window that looks and acts like a real terminal; works with just a keyboard).
-- **Themes:** Automatic, Light, Dark or AMOLED black (vivid colors on pure black), with 11 colors (Mono = black and white). Pixel-style picker in Settings.
+- **Themes:** Automatic, Light, Dark or AMOLED black (vivid colors on pure black), with 20 colors, bright Red to Magenta included (Mono = black and white). Pixel-style picker in Settings.
 - **Terminal variants,** each with its own look: GLaDOS (her glowing eye watches you talk), Phosphor (old green monitor), Ice (office mainframe), CMD and PowerShell (like the Windows ones). Each one also comes in light.
 - **Personality:** Default or GLaDOS (beta).
 - **Voice:** your words show as you speak, answers are read aloud, Gemini notices when you stop talking (on by default). Optional follow-up listening (off by default).
