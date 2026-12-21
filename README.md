@@ -41,7 +41,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Glow** (optional): smooth moving inner edge rim and soft outer glow while listening or thinking.
 - **Floating bubble (Minimize):** shrinks into a bubble with **independent Classic / Expressive animation** — seven shapes for Material and Neural (Cookie, Circle, Squircle, Sunny, Clover, Pill, Edge tab), four for Terminal. Drag onto the X to close.
 - **App icon & logo:** centered EV Cyan-Sapphire star pair sized to stock Google app proportions, with matching Assistant Settings gear icon and dark-mode background.
-- **Wake word:** say "Hey Jarvis" or import your own openWakeWord model (up to two words); listens on-device while keeping music playing ([openWakeWord](https://github.com/dscripka/openWakeWord), CC BY-NC-SA 4.0).
+- **Wake word:** say "Hey Jarvis" or make/import your own `.tflite` model with [openwakeword-maker](https://github.com/darkfakinaway69/openwakeword-maker) (up to two words); listens on-device while keeping music playing ([openWakeWord](https://github.com/dscripka/openWakeWord), CC BY-NC-SA 4.0).
 - **Updates:** daily update check with progress and one-tap install (Settings › Updates); optional **Get test versions** toggle.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
 - **Actions:** navigation (including Google Maps saved Home/Work with the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+), Google Search answers with sources, and built-in photo/file picker.
