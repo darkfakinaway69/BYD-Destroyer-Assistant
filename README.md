@@ -79,16 +79,16 @@ Apple Music, Deezer, Tidal or any other player can play songs straight from the 
 1. Pick the app in Settings › Apps › Music app. It's listed if it opens for "play from search" (`android.media.action.MEDIA_PLAY_FROM_SEARCH`); most music apps do.
 2. When you ask for a song, the assistant sends that intent to the app with:
    - `SearchManager.QUERY` (`query`): what to play, e.g. "Bohemian Rhapsody Queen".
-   - `com.overlay.byd.destroyer.assistant.extra.AUTOPLAY` = `true`: play the top result right away instead of showing the search.
-   - `com.overlay.byd.destroyer.assistant.extra.BACKGROUND` = `true`: once it plays, leave the screen so what was open before shows again.
-   - `com.overlay.byd.destroyer.assistant.extra.CALLER` = `com.overlay.byd.destroyer.assistant`: who asked (for your logs).
+   - `com.gil.byd.destroyer.assistant.extra.AUTOPLAY` = `true`: play the top result right away instead of showing the search.
+   - `com.gil.byd.destroyer.assistant.extra.BACKGROUND` = `true`: once it plays, leave the screen so what was open before shows again.
+   - `com.gil.byd.destroyer.assistant.extra.CALLER` = `com.gil.byd.destroyer.assistant`: who asked (for your logs).
 3. In your patch, where the app receives that intent:
    ```kotlin
    val query = intent.getStringExtra(SearchManager.QUERY)
-   if (intent.getBooleanExtra("com.overlay.byd.destroyer.assistant.extra.AUTOPLAY", false)) {
+   if (intent.getBooleanExtra("com.gil.byd.destroyer.assistant.extra.AUTOPLAY", false)) {
        // search for query and start the first result
    }
-   if (intent.getBooleanExtra("com.overlay.byd.destroyer.assistant.extra.BACKGROUND", false)) {
+   if (intent.getBooleanExtra("com.gil.byd.destroyer.assistant.extra.BACKGROUND", false)) {
        // once the song plays: activity.moveTaskToBack(true)
    }
    ```
