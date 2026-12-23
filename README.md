@@ -34,7 +34,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 ## Features
 - **Three looks:** **Neural**, **Material**, or **Terminal** (a clean window that acts like a real terminal and works with just a keyboard).
 - **Classic & Expressive variants:** Neural and Material each offer **Classic** (original clean look) and **Expressive** (rotating iridescent gradient, breathing glow, and voice-reactive listening animations).
-- **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal), with **Nebula** (default), **Aurora**, **Prism**, and **Sapphire** at the top of the picker, plus vivid Red through Magenta and Mono.
+- **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal), with **Dusty Nebula** (default), **Nebula**, **Aurora**, **Prism**, and **Sapphire** at the top of the picker, plus vivid Red through Magenta and Mono.
 - **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell — each with dark and light modes and a button-group picker in Settings.
 - **Personality:** Default or GLaDOS.
 - **Voice:** live words as you speak, spoken answers, automatic end-of-speech detection (on by default), and optional follow-up listening.
