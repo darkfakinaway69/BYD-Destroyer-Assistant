@@ -1,20 +1,3 @@
-## BYD Destroyer 05 Suite
-
-Apps and [Morphe](https://morphe.software) patches made to work together on BYD Destroyer 05 (DiLink) head units without Google services:
-
-**Apps**
-- **[BYD Destroyer Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant)** — A Gemini voice assistant overlay using your own API key, with custom themes, wake word support, and hands-free car control.
-- **[BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)** — Background service that reads live car data and **integrates climate control into BYD Destroyer Assistant's voice commands**. It also powers **real-time battery, fuel, and range estimates inside the patched Google Maps Automotive** EV/Hybrid planner and Car info live card.
-- **[BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera)** — Pixel Camera-based app for taking photos, Night shots, videos, and time lapses for fun (not intended for continuous dashcam security recording), with HDR, 22 color palettes, and voice control via BYD Destroyer Assistant.
-
-**Morphe Patches**
-- **[Google Maps Automotive](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer)** — MicroG-RE & Android 10 support, EV/Hybrid battery & fuel planner, 3D vehicle icon, voice engine, Now playing & Car info live cards, and BYD Destroyer Assistant button integration.
-- **[YouTube Music & Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer)** — Adds Now playing live card & lyrics support for the patched Google Maps Automotive, and BYD Destroyer Assistant autoplay integration for BYD head units.
-- **[Files by Google](https://github.com/darkfakinaway69/files-by-google-for-byd-destroyer)** — MicroG-RE, Android 10, and USB drive support for Files by Google on DiLink head units.
-- **[Files (DocumentsUI)](https://github.com/darkfakinaway69/documentsui-for-byd-destroyer)** — Runs Google's Files (DocumentsUI) on Android 10 BYD head units with internal storage, Downloads, SD card, and USB drive support.
-
----
-
 # BYD Destroyer Assistant
 A Gemini voice assistant that pops up over any screen, like the stock Gemini overlay, using your own free Gemini API
 key. Made for Android 10+ devices **without Google services**. Tested on a BYD Destroyer 05 (DiLink 3.0, Android 10).
@@ -23,47 +6,48 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
-| **Neural** | <img src="docs/screenshots/neural_listening-12.webp" alt="Neural, listening"> | <img src="docs/screenshots/neural_answered-12.webp" alt="Neural, with an answer"> | <img src="docs/screenshots/neural_picker-12.webp" alt="Neural, file picker"> |
-| **Material** | <img src="docs/screenshots/material_listening-12.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-12.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-12.webp" alt="Material, file picker"> |
-| **Terminal<br>GLaDOS** | <img src="docs/screenshots/terminal_glados_listening-12.webp" alt="Terminal GLaDOS, listening"> | <img src="docs/screenshots/terminal_glados_answered-12.webp" alt="Terminal GLaDOS, with an answer"> | <img src="docs/screenshots/terminal_glados_picker-12.webp" alt="Terminal GLaDOS, file picker"> |
-| **GLaDOS<br>light** | <img src="docs/screenshots/terminal_glados_light_listening-12.webp" alt="Terminal GLaDOS light, listening"> | <img src="docs/screenshots/terminal_glados_light_answered-12.webp" alt="Terminal GLaDOS light, with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-12.webp" alt="Terminal GLaDOS light, file picker"> |
+| **Neural** | <img src="docs/screenshots/neural_listening-13.webp" alt="Neural, listening"> | <img src="docs/screenshots/neural_answered-13.webp" alt="Neural, with an answer"> | <img src="docs/screenshots/neural_picker-13.webp" alt="Neural, file picker"> |
+| **Material** | <img src="docs/screenshots/material_listening-13.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-13.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-13.webp" alt="Material, file picker"> |
+| **Terminal: GLaDOS (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-13.webp" alt="Terminal: GLaDOS (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-13.webp" alt="Terminal: GLaDOS (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-13.webp" alt="Terminal: GLaDOS (dark mode), file picker"> |
+| **Terminal: GLaDOS (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-13.webp" alt="Terminal: GLaDOS (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-13.webp" alt="Terminal: GLaDOS (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-13.webp" alt="Terminal: GLaDOS (light mode), file picker"> |
 
 <details>
-<summary><b>More Terminal variants:</b> Phosphor green, Ice, CMD, PowerShell (with light versions)</summary>
+<summary><b>More Terminal variants:</b> Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
-| **Phosphor green** | <img src="docs/screenshots/terminal_phosphor_listening-12.webp" alt="Phosphor green, listening"> | <img src="docs/screenshots/terminal_phosphor_answered-12.webp" alt="Phosphor green, with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-12.webp" alt="Phosphor green, file picker"> |
-| **Phosphor green light** | <img src="docs/screenshots/terminal_phosphor_light_listening-12.webp" alt="Phosphor green light, listening"> | <img src="docs/screenshots/terminal_phosphor_light_answered-12.webp" alt="Phosphor green light, with an answer"> | <img src="docs/screenshots/terminal_phosphor_light_picker-12.webp" alt="Phosphor green light, file picker"> |
-| **Ice** | <img src="docs/screenshots/terminal_ice_listening-12.webp" alt="Ice, listening"> | <img src="docs/screenshots/terminal_ice_answered-12.webp" alt="Ice, with an answer"> | <img src="docs/screenshots/terminal_ice_picker-12.webp" alt="Ice, file picker"> |
-| **Ice light** | <img src="docs/screenshots/terminal_ice_light_listening-12.webp" alt="Ice light, listening"> | <img src="docs/screenshots/terminal_ice_light_answered-12.webp" alt="Ice light, with an answer"> | <img src="docs/screenshots/terminal_ice_light_picker-12.webp" alt="Ice light, file picker"> |
-| **CMD** | <img src="docs/screenshots/terminal_mono_listening-12.webp" alt="CMD, listening"> | <img src="docs/screenshots/terminal_mono_answered-12.webp" alt="CMD, with an answer"> | <img src="docs/screenshots/terminal_mono_picker-12.webp" alt="CMD, file picker"> |
-| **CMD light** | <img src="docs/screenshots/terminal_mono_light_listening-12.webp" alt="CMD light, listening"> | <img src="docs/screenshots/terminal_mono_light_answered-12.webp" alt="CMD light, with an answer"> | <img src="docs/screenshots/terminal_mono_light_picker-12.webp" alt="CMD light, file picker"> |
-| **PowerShell** | <img src="docs/screenshots/terminal_shell_listening-12.webp" alt="PowerShell, listening"> | <img src="docs/screenshots/terminal_shell_answered-12.webp" alt="PowerShell, with an answer"> | <img src="docs/screenshots/terminal_shell_picker-12.webp" alt="PowerShell, file picker"> |
-| **PowerShell light** | <img src="docs/screenshots/terminal_shell_light_listening-12.webp" alt="PowerShell light, listening"> | <img src="docs/screenshots/terminal_shell_light_answered-12.webp" alt="PowerShell light, with an answer"> | <img src="docs/screenshots/terminal_shell_light_picker-12.webp" alt="PowerShell light, file picker"> |
+| **Terminal: Phosphor green (dark mode)** | <img src="docs/screenshots/terminal_phosphor_listening-13.webp" alt="Terminal: Phosphor green (dark mode), listening"> | <img src="docs/screenshots/terminal_phosphor_answered-13.webp" alt="Terminal: Phosphor green (dark mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-13.webp" alt="Terminal: Phosphor green (dark mode), file picker"> |
+| **Terminal: Phosphor green (light mode)** | <img src="docs/screenshots/terminal_phosphor_light_listening-13.webp" alt="Terminal: Phosphor green (light mode), listening"> | <img src="docs/screenshots/terminal_phosphor_light_answered-13.webp" alt="Terminal: Phosphor green (light mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_light_picker-13.webp" alt="Terminal: Phosphor green (light mode), file picker"> |
+| **Terminal: Ice (dark mode)** | <img src="docs/screenshots/terminal_ice_listening-13.webp" alt="Terminal: Ice (dark mode), listening"> | <img src="docs/screenshots/terminal_ice_answered-13.webp" alt="Terminal: Ice (dark mode), with an answer"> | <img src="docs/screenshots/terminal_ice_picker-13.webp" alt="Terminal: Ice (dark mode), file picker"> |
+| **Terminal: Ice (light mode)** | <img src="docs/screenshots/terminal_ice_light_listening-13.webp" alt="Terminal: Ice (light mode), listening"> | <img src="docs/screenshots/terminal_ice_light_answered-13.webp" alt="Terminal: Ice (light mode), with an answer"> | <img src="docs/screenshots/terminal_ice_light_picker-13.webp" alt="Terminal: Ice (light mode), file picker"> |
+| **Terminal: CMD (dark mode)** | <img src="docs/screenshots/terminal_mono_listening-13.webp" alt="Terminal: CMD (dark mode), listening"> | <img src="docs/screenshots/terminal_mono_answered-13.webp" alt="Terminal: CMD (dark mode), with an answer"> | <img src="docs/screenshots/terminal_mono_picker-13.webp" alt="Terminal: CMD (dark mode), file picker"> |
+| **Terminal: CMD (light mode)** | <img src="docs/screenshots/terminal_mono_light_listening-13.webp" alt="Terminal: CMD (light mode), listening"> | <img src="docs/screenshots/terminal_mono_light_answered-13.webp" alt="Terminal: CMD (light mode), with an answer"> | <img src="docs/screenshots/terminal_mono_light_picker-13.webp" alt="Terminal: CMD (light mode), file picker"> |
+| **Terminal: PowerShell (dark mode)** | <img src="docs/screenshots/terminal_shell_listening-13.webp" alt="Terminal: PowerShell (dark mode), listening"> | <img src="docs/screenshots/terminal_shell_answered-13.webp" alt="Terminal: PowerShell (dark mode), with an answer"> | <img src="docs/screenshots/terminal_shell_picker-13.webp" alt="Terminal: PowerShell (dark mode), file picker"> |
+| **Terminal: PowerShell (light mode)** | <img src="docs/screenshots/terminal_shell_light_listening-13.webp" alt="Terminal: PowerShell (light mode), listening"> | <img src="docs/screenshots/terminal_shell_light_answered-13.webp" alt="Terminal: PowerShell (light mode), with an answer"> | <img src="docs/screenshots/terminal_shell_light_picker-13.webp" alt="Terminal: PowerShell (light mode), file picker"> |
 
 </details>
 
 **Settings**, in Material, Neural and Terminal:
 
-![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-12.webp)
+![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-13.webp)
 
 ## Features
 - **Three looks:** **Neural**, **Material**, or **Terminal** (a clean window that acts like a real terminal and works with just a keyboard).
 - **Classic & Expressive variants:** Neural and Material each offer **Classic** (original clean look) and **Expressive** (rotating iridescent gradient, breathing glow, and voice-reactive listening animations).
-- **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic), with 20 colors including **Nebula** (default), **Sapphire** (matches the app icon), vivid Red through Magenta, and Mono.
-- **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell — each with a light theme and a button-group picker in Settings.
+- **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal), with **Nebula** (default), **Aurora**, **Prism**, and **Sapphire** at the top of the picker, plus vivid Red through Magenta and Mono.
+- **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell — each with dark and light modes and a button-group picker in Settings.
 - **Personality:** Default or GLaDOS.
 - **Voice:** live words as you speak, spoken answers, automatic end-of-speech detection (on by default), and optional follow-up listening.
 - **Glow** (optional): smooth moving inner edge rim and soft outer glow while listening or thinking.
-- **Floating bubble (Minimize):** shrinks into a bubble with **independent Classic / Expressive animation** — seven shapes for Material and Neural (Cookie, Circle, Squircle, Sunny, Clover, Pill, Edge tab), four for Terminal. Drag onto the X to close.
-- **App icon & logo:** centered EV Cyan-Sapphire star pair sized to stock Google app proportions, with matching Assistant Settings gear icon and dark-mode background.
+- **Floating bubble (Bubble mode):** choose **Off**, **When minimized**, or **Always on** (stays on screen as a bubble and can be tucked into the side edge as a pull handle). Includes **independent Classic / Expressive animation** — seven shapes for Material and Neural (Cookie, Circle, Squircle, Sunny, Clover, Pill, Edge tab), four for Terminal. Drag onto the X or side edge to close/tuck.
+- **App icon & logo:** rounded two-star icon sized to stock Google app proportions, with matching Assistant Settings gear icon and dark-mode background.
 - **Wake word:** say "Hey Jarvis" or make/import your own `.tflite` model with [openwakeword-maker](https://github.com/darkfakinaway69/openwakeword-maker) (up to two words); listens on-device while keeping music playing ([openWakeWord](https://github.com/dscripka/openWakeWord), CC BY-NC-SA 4.0).
-- **Updates:** daily update check with progress and one-tap install (Settings › Updates); optional **Get test versions** toggle.
+- **Updates:** inline Updates card in Settings › Updates with daily checks, progress, one-tap install, and a direct GitHub link if reinstalling is needed; optional **Get test versions** toggle.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
 - **Actions:** navigation (including Google Maps saved Home/Work with the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+), Google Search answers with sources, and built-in photo/file picker.
 - **Steering-wheel button** (single, double, or press and hold) and default assistant, even on head units that hide those settings (one-time ADB permission).
-- **Car controls:** temperature, fan, A/C, recirculation, airflow, and defrost (side mirrors too) by voice. Needs [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services). BYD Destroyer 05 only.
+- **BYD Destroyer Services:** temperature, fan, A/C, recirculation, airflow, and defrost (side mirrors too) by voice. Needs [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services). BYD Destroyer 05 only.
+- **Camera:** take a photo, take a video, take a night photo, or take a timelapse by voice (works with the companion BYD Destroyer Camera app).
 - **Troubleshooting:** Settings › Troubleshooting › Save log file writes a diagnostic report to Download.
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย. Want yours? Open an issue.
 
