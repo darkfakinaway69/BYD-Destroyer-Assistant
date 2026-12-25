@@ -15,7 +15,7 @@ Apps, [Morphe](https://morphe.software) patches, and tools made to work together
 - **[Files (DocumentsUI)](https://github.com/darkfakinaway69/documentsui-for-byd-destroyer)** — Runs Google's Files (DocumentsUI) on Android 10 BYD head units with internal storage, Downloads, SD card, and USB drive support.
 
 **Tools**
-- **[openWakeWord maker](https://github.com/darkfakinaway69/openwakeword-maker)** — Generates custom on-device `.tflite` wake word models for BYD Destroyer Assistant on GitHub Actions.
+- **[openWakeWord maker](https://github.com/darkfakinaway69/openwakeword-maker)** — Generates custom on-device `.tflite` wake word models on GitHub Actions, for BYD Destroyer Assistant 1.1.11 and older.
 
 ---
 
@@ -62,7 +62,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Glow** (optional): smooth moving inner edge rim and soft outer glow while listening or thinking.
 - **Floating bubble (Bubble mode):** choose **Off**, **When minimized**, or **Always on** (stays on screen as a bubble and can be tucked into the side edge as a pull handle). Includes **independent Classic / Expressive animation** — seven shapes for Material and Neural (Cookie, Circle, Squircle, Sunny, Clover, Pill, Edge tab), four for Terminal. Drag onto the X or side edge to close/tuck.
 - **App icon & logo:** rounded two-star icon sized to stock Google app proportions, with matching Assistant Settings gear icon and dark-mode background.
-- **Wake word:** say "Hey Jarvis" or make/import your own `.tflite` model with [openwakeword-maker](https://github.com/darkfakinaway69/openwakeword-maker) (up to two words); listens on-device while keeping music playing ([openWakeWord](https://github.com/dscripka/openWakeWord), CC BY-NC-SA 4.0).
+- **Wake word:** say "Hey Jarvis" or import your own `.onnx` model (up to two words), trained with [LiveKit WakeWord 2](https://github.com/livekit/livekit-wakeword); listens on-device while keeping music playing (LiveKit WakeWord, Apache 2.0).
 - **Updates:** inline Updates card in Settings › Updates with daily checks, progress, one-tap install, and a direct GitHub link if reinstalling is needed; optional **Get test versions** toggle.
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
 - **Actions:** navigation (including Google Maps saved Home/Work with the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+), Google Search answers with sources, and built-in photo/file picker.
