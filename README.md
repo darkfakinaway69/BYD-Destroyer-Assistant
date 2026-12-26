@@ -50,7 +50,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 
 **Settings**, in Material, Neural and Terminal:
 
-![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-13.webp)
+![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-14.webp)
 
 ## Features
 - **Three looks:** **Neural**, **Material**, or **Terminal** (a clean window that acts like a real terminal and works with just a keyboard).
@@ -60,7 +60,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Personality:** Default or GLaDOS.
 - **Voice:** live words as you speak, spoken answers, automatic end-of-speech detection (on by default), and optional follow-up listening.
 - **Glow** (optional): smooth moving inner edge rim and soft outer glow while listening or thinking.
-- **Floating bubble (Bubble mode):** choose **Off**, **When minimized**, or **Always on** (stays on screen as a bubble and can be tucked into the side edge as a pull handle). Includes **independent Classic / Expressive animation** — seven shapes for Material and Neural (Cookie, Circle, Squircle, Sunny, Clover, Pill, Edge tab), four for Terminal. Drag onto the X or side edge to close/tuck.
+- **Floating bubble (Bubble mode):** choose **Off**, **When minimized**, or **Always on** (stays on screen as a bubble and can be tucked into the side edge as a pull handle). Seven shapes for Material and Neural (Cookie, Circle, Squircle, Sunny, Clover, Pill, Edge tab), four for Terminal. Drag onto the X or side edge to close/tuck.
 - **App icon & logo:** rounded two-star icon sized to stock Google app proportions, with matching Assistant Settings gear icon and dark-mode background.
 - **Wake word:** say "Hey Jarvis" or import your own `.onnx` model (up to two words), trained with [LiveKit WakeWord 2](https://github.com/livekit/livekit-wakeword); listens on-device while keeping music playing (LiveKit WakeWord, Apache 2.0).
 - **Updates:** inline Updates card in Settings › Updates with daily checks, progress, one-tap install, and a direct GitHub link if reinstalling is needed; optional **Get test versions** toggle.
