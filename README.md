@@ -28,9 +28,22 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 | | Listening | Answered | File picker |
 |---|---|---|---|
 | **Neural** | <img src="docs/screenshots/neural_listening-13.webp" alt="Neural, listening"> | <img src="docs/screenshots/neural_answered-13.webp" alt="Neural, with an answer"> | <img src="docs/screenshots/neural_picker-13.webp" alt="Neural, file picker"> |
+| **Neural: Destroyer (Cosmos black)** | <img src="docs/screenshots/destroyer_cosmos_black_listening-1.webp" alt="Neural: Destroyer (Cosmos black), listening"> | <img src="docs/screenshots/destroyer_cosmos_black_answered-1.webp" alt="Neural: Destroyer (Cosmos black), with an answer"> | <img src="docs/screenshots/destroyer_cosmos_black_picker-1.webp" alt="Neural: Destroyer (Cosmos black), file picker"> |
 | **Material** | <img src="docs/screenshots/material_listening-13.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-13.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-13.webp" alt="Material, file picker"> |
 | **Terminal: GLaDOS (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-13.webp" alt="Terminal: GLaDOS (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-13.webp" alt="Terminal: GLaDOS (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-13.webp" alt="Terminal: GLaDOS (dark mode), file picker"> |
 | **Terminal: GLaDOS (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-13.webp" alt="Terminal: GLaDOS (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-13.webp" alt="Terminal: GLaDOS (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-13.webp" alt="Terminal: GLaDOS (light mode), file picker"> |
+
+<details>
+<summary><b>More Destroyer colors:</b> Harbor grey (dark & light mode), Arctic white, Quartz blue</summary>
+
+| | Listening | Answered | File picker |
+|---|---|---|---|
+| **Destroyer: Harbor grey (dark mode)** | <img src="docs/screenshots/destroyer_harbor_grey_dark_listening-1.webp" alt="Destroyer: Harbor grey (dark mode), listening"> | <img src="docs/screenshots/destroyer_harbor_grey_dark_answered-1.webp" alt="Destroyer: Harbor grey (dark mode), with an answer"> | <img src="docs/screenshots/destroyer_harbor_grey_dark_picker-1.webp" alt="Destroyer: Harbor grey (dark mode), file picker"> |
+| **Destroyer: Harbor grey (light mode)** | <img src="docs/screenshots/destroyer_harbor_grey_light_listening-1.webp" alt="Destroyer: Harbor grey (light mode), listening"> | <img src="docs/screenshots/destroyer_harbor_grey_light_answered-1.webp" alt="Destroyer: Harbor grey (light mode), with an answer"> | <img src="docs/screenshots/destroyer_harbor_grey_light_picker-1.webp" alt="Destroyer: Harbor grey (light mode), file picker"> |
+| **Destroyer: Arctic white** | <img src="docs/screenshots/destroyer_arctic_white_listening-1.webp" alt="Destroyer: Arctic white, listening"> | <img src="docs/screenshots/destroyer_arctic_white_answered-1.webp" alt="Destroyer: Arctic white, with an answer"> | <img src="docs/screenshots/destroyer_arctic_white_picker-1.webp" alt="Destroyer: Arctic white, file picker"> |
+| **Destroyer: Quartz blue** | <img src="docs/screenshots/destroyer_quartz_blue_listening-1.webp" alt="Destroyer: Quartz blue, listening"> | <img src="docs/screenshots/destroyer_quartz_blue_answered-1.webp" alt="Destroyer: Quartz blue, with an answer"> | <img src="docs/screenshots/destroyer_quartz_blue_picker-1.webp" alt="Destroyer: Quartz blue, file picker"> |
+
+</details>
 
 <details>
 <summary><b>More Terminal variants:</b> Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
@@ -55,6 +68,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 ## Features
 - **Three looks:** **Neural**, **Material**, or **Terminal** (a clean window that acts like a real terminal and works with just a keyboard).
 - **Classic & Expressive variants:** Neural and Material each offer **Classic** (original clean look) and **Expressive** (rotating iridescent gradient, breathing glow, and voice-reactive listening animations).
+- **Destroyer variant** (Neural): the look of the BYD Destroyer 05, with a red light line, silver buttons and four car colors: Cosmos black, Harbor grey, Arctic white, and Quartz blue.
 - **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal), with **Dusty Nebula** (default), **Nebula**, **Aurora**, **Prism**, and **Sapphire** at the top of the picker, plus vivid Red through Magenta and Mono.
 - **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell — each with dark and light modes and a button-group picker in Settings.
 - **Personality:** Default or GLaDOS.
