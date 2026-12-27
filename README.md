@@ -31,7 +31,6 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 | **Neural: Destroyer (Cosmos black)** | <img src="docs/screenshots/destroyer_cosmos_black_listening-1.webp" alt="Neural: Destroyer (Cosmos black), listening"> | <img src="docs/screenshots/destroyer_cosmos_black_answered-1.webp" alt="Neural: Destroyer (Cosmos black), with an answer"> | <img src="docs/screenshots/destroyer_cosmos_black_picker-1.webp" alt="Neural: Destroyer (Cosmos black), file picker"> |
 | **Material** | <img src="docs/screenshots/material_listening-13.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-13.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-13.webp" alt="Material, file picker"> |
 | **Terminal: GLaDOS (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-13.webp" alt="Terminal: GLaDOS (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-13.webp" alt="Terminal: GLaDOS (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-13.webp" alt="Terminal: GLaDOS (dark mode), file picker"> |
-| **Terminal: GLaDOS (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-13.webp" alt="Terminal: GLaDOS (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-13.webp" alt="Terminal: GLaDOS (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-13.webp" alt="Terminal: GLaDOS (light mode), file picker"> |
 
 <details>
 <summary><b>More Destroyer colors:</b> Harbor grey (dark & light mode), Arctic white, Quartz blue</summary>
@@ -46,10 +45,11 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 </details>
 
 <details>
-<summary><b>More Terminal variants:</b> Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
+<summary><b>More Terminal variants:</b> GLaDOS (light mode), Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
+| **Terminal: GLaDOS (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-13.webp" alt="Terminal: GLaDOS (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-13.webp" alt="Terminal: GLaDOS (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-13.webp" alt="Terminal: GLaDOS (light mode), file picker"> |
 | **Terminal: Phosphor green (dark mode)** | <img src="docs/screenshots/terminal_phosphor_listening-13.webp" alt="Terminal: Phosphor green (dark mode), listening"> | <img src="docs/screenshots/terminal_phosphor_answered-13.webp" alt="Terminal: Phosphor green (dark mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-13.webp" alt="Terminal: Phosphor green (dark mode), file picker"> |
 | **Terminal: Phosphor green (light mode)** | <img src="docs/screenshots/terminal_phosphor_light_listening-13.webp" alt="Terminal: Phosphor green (light mode), listening"> | <img src="docs/screenshots/terminal_phosphor_light_answered-13.webp" alt="Terminal: Phosphor green (light mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_light_picker-13.webp" alt="Terminal: Phosphor green (light mode), file picker"> |
 | **Terminal: Ice (dark mode)** | <img src="docs/screenshots/terminal_ice_listening-13.webp" alt="Terminal: Ice (dark mode), listening"> | <img src="docs/screenshots/terminal_ice_answered-13.webp" alt="Terminal: Ice (dark mode), with an answer"> | <img src="docs/screenshots/terminal_ice_picker-13.webp" alt="Terminal: Ice (dark mode), file picker"> |
@@ -61,28 +61,32 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 
 </details>
 
-**Settings**, in Material, Neural and Terminal:
+<details>
+<summary><b>Settings screenshots:</b> Material, Neural, Terminal</summary>
 
 ![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-14.webp)
 
+</details>
+
 ## Features
-- **Three looks:** **Neural**, **Material**, or **Terminal** (a clean window that acts like a real terminal and works with just a keyboard).
-- **Classic & Expressive variants:** Neural and Material each offer **Classic** (original clean look) and **Expressive** (rotating iridescent gradient, breathing glow, and voice-reactive listening animations).
-- **Destroyer variant** (Neural): the look of the BYD Destroyer 05, with a red light line, silver buttons and four car colors: Cosmos black, Harbor grey, Arctic white, and Quartz blue.
-- **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal), with **Dusty Nebula** (default), **Nebula**, **Aurora**, **Prism**, and **Sapphire** at the top of the picker, plus vivid Red through Magenta and Mono.
-- **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell — each with dark and light modes and a button-group picker in Settings.
+- **Three looks:** Neural, Material, or Terminal.
+- **Classic & Expressive variants:** Neural and Material each offer Classic (clean and simple) and Expressive (rotating iridescent gradient, breathing glow, and voice-reactive listening animations).
+- **Destroyer variant** (Neural): the look of the BYD Destroyer 05, with a red light line, silver buttons, and four car colors: Cosmos black, Harbor grey, Arctic white, and Quartz blue.
+- **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell, each with dark and light modes.
+- **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal). Pick Dusty Nebula (default), Nebula, Aurora, Prism, Sapphire, vivid Red through Magenta, or Mono.
 - **Personality:** Default or GLaDOS.
 - **Voice:** live words as you speak, spoken answers, automatic end-of-speech detection (on by default), and optional follow-up listening.
-- **Glow** (optional): smooth moving inner edge rim and soft outer glow while listening or thinking.
-- **Floating bubble (Bubble mode):** choose **Off**, **When minimized**, or **Always on** (stays on screen as a bubble and can be tucked into the side edge as a pull handle). Seven shapes for Material and Neural (Cookie, Circle, Squircle, Sunny, Clover, Pill, Edge tab), four for Terminal. Drag onto the X or side edge to close/tuck.
-- **App icon & logo:** rounded two-star icon sized to stock Google app proportions, with matching Assistant Settings gear icon and dark-mode background.
-- **Wake word:** say "Hey Jarvis" or import your own `.onnx` model (up to two words), trained with [LiveKit WakeWord 2](https://github.com/livekit/livekit-wakeword); listens on-device while keeping music playing (LiveKit WakeWord, Apache 2.0).
-- **Updates:** inline Updates card in Settings › Updates with daily checks, progress, one-tap install, and a direct GitHub link if reinstalling is needed; optional **Get test versions** toggle.
+- **Wake word:** say "Hey Jarvis" or import your own `.onnx` model (up to two words), trained with [LiveKit WakeWord 2](https://github.com/livekit/livekit-wakeword). Listens on-device, keeps your music playing, and lets you set how strict it is.
+- **Glow** (optional): a smooth moving inner edge and a soft outer glow while listening or thinking.
+- **Floating bubble:** Off, When minimized, or Always on (stays on screen and can be tucked into the side edge as a pull handle). Seven designs for Neural and Material, four for Terminal.
+- **Home screen widgets:** talk or type to the assistant from your home screen.
+- **App icon & logo:** rounded two-star icon sized like the stock Google apps, with a matching gear icon for Assistant Settings and a dark-mode background.
+- **Actions:** navigation, Google Search answers with sources, and a built-in photo/file picker. Google Maps' saved Home and Work need the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer).
+- **Car controls** (BYD Destroyer 05 only): temperature, fan, A/C, recirculation, airflow, and defrost (side mirrors too) by voice. Needs [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services).
+- **Camera:** take a photo, video, night photo, or timelapse by voice. Needs [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera).
+- **Steering-wheel button** (single press, double press, or press and hold) and default assistant, even on head units that hide those settings (one-time ADB permission).
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
-- **Actions:** navigation (including Google Maps saved Home/Work with the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) 1.5.0+), Google Search answers with sources, and built-in photo/file picker.
-- **Steering-wheel button** (single, double, or press and hold) and default assistant, even on head units that hide those settings (one-time ADB permission).
-- **BYD Destroyer Services:** temperature, fan, A/C, recirculation, airflow, and defrost (side mirrors too) by voice. Needs [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services). BYD Destroyer 05 only.
-- **Camera:** take a photo, take a video, take a night photo, or take a timelapse by voice (works with the companion BYD Destroyer Camera app).
+- **Updates:** daily checks and one-tap install in Settings › Updates, with a direct GitHub link if reinstalling is needed. Optional **Get test versions** toggle.
 - **Troubleshooting:** Settings › Troubleshooting › Save log file writes a diagnostic report to Download.
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย. Want yours? Open an issue.
 
@@ -133,7 +137,7 @@ Apple Music, Deezer, Tidal or any other player can play songs straight from the 
 Working examples: the "Assistant autoplay" patch for YouTube Music and Spotify in [ytmusic-spotify-for-byd-destroyer](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer). Playing with no screen at all (and the "now playing" card) works only with those two for now. Made a patch for another app? Open an issue.
 
 ## Credits
-- Google Sans font: SIL OFL 1.1 · Material Symbols: Apache 2.0
+- Google Sans font: SIL OFL 1.1 · Material Symbols: Apache 2.0 · LiveKit WakeWord: Apache 2.0
 - Button access idea: [kangrio/Assistant](https://github.com/kangrio/Assistant) (MIT)
 
 Not affiliated with Google. "Gemini" is a trademark of Google LLC.
