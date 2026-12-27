@@ -99,21 +99,22 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 3. In **Buttons & system access**, set up the voice button and default assistant.
 4. **BYD DiLink: untick the app under Disable Autostart. DON'T FORGET TO DO THIS AFTER EVERY UPDATE OR ELSE BUTTON WILL STOP WORKING.**
 
-## Reading answers aloud
-Settings › Answers › Voice: **Automatic** (default), **This device's voice**, or **Gemini's voice** (needs no voice
-app, but is slower and uses your API key). No voice app? Try RHVoice or SherpaTTS (F-Droid), or
-[google-tts-microg](https://github.com/fangkampanat/google-tts-microg).
+## Apps that work with the assistant
+All optional:
 
-## Music
-![Neural look playing a song, with the now playing card](docs/screenshots/neural_music-5.webp)
+| For | Get | What it adds |
+|---|---|---|
+| **Navigation** | [Google Maps patches](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) | "Navigate home" and "Navigate to work" use the places saved in Google Maps, and Maps' Gemini button opens the assistant. |
+| **Music** | [YouTube Music & Spotify patches](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) | Songs play in the background with a "now playing" card. Needs the **Assistant autoplay** patch (not yet tested with Spotify). |
+| **Spoken answers** | [RHVoice](https://f-droid.org/packages/com.github.olga_yakovleva.rhvoice.android/), [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/), or [google-tts-microg](https://github.com/fangkampanat/google-tts-microg) | Reads answers aloud with a voice on your device. Without one, Gemini's voice is used: slower, and it uses your API key. |
+| **Climate** | [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) | Temperature, fan, A/C, airflow, and defrost by voice. BYD Destroyer 05 only. |
+| **Camera** | [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) | Photos, videos, night photos, and timelapses by voice. BYD Destroyer 05 only. |
 
-Music gets quieter while the assistant talks. Pick your music app in Settings › Apps; Spotify and others just work.
+Pick your navigation and music apps in Settings › Apps. Without a patch, YouTube Music and Spotify open on the screen to play. Pick the voice in Settings › Answers › Voice.
 
-With the **Assistant autoplay** patch from [ytmusic-spotify-for-byd-destroyer](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) (for YouTube Music or Spotify), songs play in the background with a "now playing" card, like Gemini.
-- **YouTube Music:** with the patch, plays in the background. Without it, YouTube Music opens and plays.
-- **Spotify:** with the patch (1.16.13+), plays in the background. Without it, Spotify opens and plays. **NOT YET TESTED**
+<details>
+<summary><b>For developers:</b> make a patch for your music app</summary>
 
-## Make a patch for your music app
 Apple Music, Deezer, Tidal or any other player can play songs straight from the assistant with a small patch.
 
 1. Pick the app in Settings › Apps › Music app. It's listed if it opens for "play from search" (`android.media.action.MEDIA_PLAY_FROM_SEARCH`); most music apps do.
@@ -135,6 +136,8 @@ Apple Music, Deezer, Tidal or any other player can play songs straight from the 
    Without a patch the app simply ignores the extras and opens its search.
 
 Working examples: the "Assistant autoplay" patch for YouTube Music and Spotify in [ytmusic-spotify-for-byd-destroyer](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer). Playing with no screen at all (and the "now playing" card) works only with those two for now. Made a patch for another app? Open an issue.
+
+</details>
 
 ## Credits
 - Google Sans font: SIL OFL 1.1 · Material Symbols: Apache 2.0 · LiveKit WakeWord: Apache 2.0
