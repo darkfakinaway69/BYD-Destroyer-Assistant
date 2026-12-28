@@ -76,7 +76,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell, each with dark and light modes.
 - **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal). Pick Dusty Nebula (default), Nebula, Aurora, Prism, Sapphire, vivid Red through Magenta, or Mono.
 - **Personality:** Default or GLaDOS.
-- **Voice:** live words as you speak, spoken answers, automatic end-of-speech detection (on by default), and optional follow-up listening.
+- **Voice:** live words as you speak, spoken answers ([each in its own language](#how-spoken-answers-pick-their-language), if your voice app has it), automatic end-of-speech detection (on by default), and optional follow-up listening.
 - **Wake word:** say "Hey Jarvis" or import your own `.onnx` model (up to two words), trained with [LiveKit WakeWord 2](https://github.com/livekit/livekit-wakeword). Listens on-device, keeps your music playing, and lets you set how strict it is.
 - **Glow** (optional): a smooth moving inner edge and a soft outer glow while listening or thinking.
 - **Floating bubble:** Off, When minimized, or Always on (stays on screen and can be tucked into the side edge as a pull handle). Seven designs for Neural and Material, four for Terminal.
@@ -89,7 +89,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
 - **Updates:** daily checks and one-tap install in Settings › Updates, with a direct GitHub link if reinstalling is needed. Optional **Get test versions** toggle.
 - **Troubleshooting:** Settings › Troubleshooting › Save log file writes a diagnostic report to Download.
-- **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย. Want yours? Open an issue.
+- **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย, Bahasa Indonesia (from 1.1.20). Want yours? Open an issue.
 
 ## Future Plans
 1. New assistant styles
@@ -111,7 +111,7 @@ All optional:
 | **Climate** | [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) | Temperature, fan, A/C, airflow, and defrost by voice. BYD Destroyer 05 only. |
 | **Camera** | [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) | Photos, videos, night photos, and timelapses by voice. BYD Destroyer 05 only. |
 
-Pick your navigation and music apps in Settings › Apps. Without a patch, YouTube Music and Spotify open on the screen to play. Pick the voice in Settings › Answers › Voice, and the voice app under **Voice app** below it.
+Pick your navigation and music apps in Settings › Apps. Without a patch, YouTube Music and Spotify open on the screen to play. Pick the voice in Settings › Answers › Voice, and the voice app and its languages under **Voice app** and **Voice language** below it.
 
 <details>
 <summary><b>For developers:</b> make a patch for your music app</summary>
@@ -139,6 +139,39 @@ Apple Music, Deezer, Tidal or any other player can play songs straight from the 
 Working examples: the "Assistant autoplay" patch for YouTube Music and Spotify in [ytmusic-spotify-for-byd-destroyer](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer). Playing with no screen at all (and the "now playing" card) works only with those two for now. Made a patch for another app? Open an issue.
 
 </details>
+
+## How spoken answers pick their language
+*New in 1.1.20, available now as a test version (Settings › Updates › **Get test versions**).*
+
+Ask in Indonesian and hear an Indonesian voice, then ask in English and hear an English one. The assistant picks the language again for every answer, on your device and without internet.
+
+**1. Choose the languages (optional)**
+
+Settings › Answers › **Voice language** lists the languages of your voice app:
+
+| You choose | What you hear |
+|---|---|
+| **Automatic** (default) | Each answer in its own language. |
+| **One language** | Every answer with that voice, also answers in other languages. |
+| **Several languages** | Each answer in whichever of them it's written in. The first one you ticked also reads everything else. |
+
+**2. The assistant recognizes the answer's language**
+
+- **Languages with their own alphabet**, such as Thai, Russian, Chinese, or Arabic, are told apart by their letters.
+- **Languages with Latin letters** are told apart by their common small words, such as "the", "yang", or "und".
+- **Casual answers** ("Sige, tapos na", "Klar, mach ich"), with the small words people use when chatting, are also recognized in English, Spanish, Portuguese, Filipino, German, French, Italian, Indonesian, and Malay.
+- **Answers too short to tell**, such as "OK!", are read in the language of your question. If that's unclear too, the assistant uses your car's language, or the first language you ticked if you ticked several.
+
+**3. A voice that has the language reads it**
+
+1. Your voice app, if it has the language.
+2. If not, [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) or Google's own text-to-speech, if installed.
+3. If not, Gemini's voice, which starts a little later. With Voice set to **This device's voice**, your voice app reads the answer anyway and may sound wrong.
+
+**Good to know**
+- Some languages need a download in the voice app first. The list marks them.
+- With Voice set to **Gemini's voice**, the Voice language setting isn't used.
+- Very short answers and answers full of song titles or names can still get the wrong voice. Ticking only the languages you use helps.
 
 ## Credits
 - Google Sans font: SIL OFL 1.1 · Material Symbols: Apache 2.0 · LiveKit WakeWord: Apache 2.0
