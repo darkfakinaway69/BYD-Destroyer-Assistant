@@ -1,28 +1,8 @@
-## BYD DESTROYER SUITE
-
-Apps, [Morphe](https://morphe.software) patches, and tools made to work together on BYD Destroyer 05 (DiLink) head units without Google services:
-
-**Apps**
-- **[BYD Destroyer Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant)** — A Gemini voice assistant overlay using your own API key, with custom themes (default **Dusty Nebula**), permanent bubble mode, wake word support, and hands-free car & camera control.
-- **[BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)** — Background service that reads live car data and **integrates climate control into BYD Destroyer Assistant's voice commands**. It also powers **real-time battery, fuel, and range estimates inside the patched Google Maps Automotive** EV/Hybrid planner and Car info live card, plus home screen widgets for car status, tyres, levels, and fuel use.
-- **[BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera)** — Pixel Camera-based app for taking photos, Night shots, videos, and time lapses for fun (not intended for continuous dashcam security recording), with HDR, 22 color palettes, and voice control via BYD Destroyer Assistant.
-- **[BYD Destroyer Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher)** — A Material 3 home screen with widgets, a floating dock, and an apps list, with car cards from BYD Destroyer Services.
-
-**Morphe Patches**
-- **[Google Maps Automotive](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer)** — MicroG-RE & Android 10 support, EV/Hybrid battery & fuel planner, 3D vehicle icon, voice engine, Now playing & Car info live cards, and BYD Destroyer Assistant button integration.
-- **[YouTube Music & Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer)** — Adds Now playing live card & lyrics support for the patched Google Maps Automotive, and BYD Destroyer Assistant autoplay integration for BYD head units.
-- **[Files by Google](https://github.com/darkfakinaway69/files-by-google-for-byd-destroyer)** — MicroG-RE, Android 10, and USB drive support for Files by Google on DiLink head units.
-- **[Files (DocumentsUI)](https://github.com/darkfakinaway69/documentsui-for-byd-destroyer)** — Runs Google's Files (DocumentsUI) on Android 10 BYD head units with internal storage, Downloads, SD card, and USB drive support.
-- **[Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer)** — Google's text-to-speech voices in 81 languages and variants on head units without Google services, for the patched Google Maps Automotive, BYD Destroyer Assistant, BYD Destroyer Services, and other apps.
-
-**Tools**
-- **[LiveKit wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker)** — Generates custom on-device `.onnx` wake word models on your own Windows PC, free, for BYD Destroyer Assistant 1.1.12 and newer. An NVIDIA graphics card is recommended; without one it takes many hours.
-
----
-
 # BYD Destroyer Assistant
-A Gemini voice assistant that pops up over any screen, like the stock Gemini overlay, using your own free Gemini API
-key. Made for Android 10+ devices **without Google services**. Tested on a BYD Destroyer 05 (DiLink 3.0, Android 10).
+
+A Gemini voice assistant that opens over any screen. It uses your own free API key and needs no Google services.
+
+Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support other cars too: [send me your car's logs](https://github.com/darkfakinaway69/BYD-Destroyer-Services#get-your-car-supported).
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
@@ -31,7 +11,6 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 | **Neural** | <img src="docs/screenshots/neural_listening-13.webp" alt="Neural, listening"> | <img src="docs/screenshots/neural_answered-13.webp" alt="Neural, with an answer"> | <img src="docs/screenshots/neural_picker-13.webp" alt="Neural, file picker"> |
 | **Neural: Destroyer (Cosmos black)** | <img src="docs/screenshots/destroyer_cosmos_black_listening-1.webp" alt="Neural: Destroyer (Cosmos black), listening"> | <img src="docs/screenshots/destroyer_cosmos_black_answered-1.webp" alt="Neural: Destroyer (Cosmos black), with an answer"> | <img src="docs/screenshots/destroyer_cosmos_black_picker-1.webp" alt="Neural: Destroyer (Cosmos black), file picker"> |
 | **Material** | <img src="docs/screenshots/material_listening-13.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-13.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-13.webp" alt="Material, file picker"> |
-| **Terminal: GLaDOS (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-13.webp" alt="Terminal: GLaDOS (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-13.webp" alt="Terminal: GLaDOS (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-13.webp" alt="Terminal: GLaDOS (dark mode), file picker"> |
 
 <details>
 <summary><b>More Destroyer colors:</b> Harbor grey (dark & light mode), Arctic white, Quartz blue</summary>
@@ -46,10 +25,11 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 </details>
 
 <details>
-<summary><b>More Terminal variants:</b> GLaDOS (light mode), Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
+<summary><b>More Terminal variants:</b> GLaDOS, Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
+| **Terminal: GLaDOS (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-13.webp" alt="Terminal: GLaDOS (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-13.webp" alt="Terminal: GLaDOS (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-13.webp" alt="Terminal: GLaDOS (dark mode), file picker"> |
 | **Terminal: GLaDOS (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-13.webp" alt="Terminal: GLaDOS (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-13.webp" alt="Terminal: GLaDOS (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-13.webp" alt="Terminal: GLaDOS (light mode), file picker"> |
 | **Terminal: Phosphor green (dark mode)** | <img src="docs/screenshots/terminal_phosphor_listening-13.webp" alt="Terminal: Phosphor green (dark mode), listening"> | <img src="docs/screenshots/terminal_phosphor_answered-13.webp" alt="Terminal: Phosphor green (dark mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-13.webp" alt="Terminal: Phosphor green (dark mode), file picker"> |
 | **Terminal: Phosphor green (light mode)** | <img src="docs/screenshots/terminal_phosphor_light_listening-13.webp" alt="Terminal: Phosphor green (light mode), listening"> | <img src="docs/screenshots/terminal_phosphor_light_answered-13.webp" alt="Terminal: Phosphor green (light mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_light_picker-13.webp" alt="Terminal: Phosphor green (light mode), file picker"> |
@@ -70,49 +50,33 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 </details>
 
 ## Features
-- **Three looks:** Neural, Material, or Terminal.
-- **Classic & Expressive variants:** Neural and Material each offer Classic (clean and simple) and Expressive (rotating iridescent gradient, breathing glow, and voice-reactive listening animations).
-- **Destroyer variant** (Neural): the look of the BYD Destroyer 05, with a red light line, silver buttons, and four car colors: Cosmos black, Harbor grey, Arctic white, and Quartz blue.
-- **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell, each with dark and light modes.
-- **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal). Pick Dusty Nebula (default), Nebula, Aurora, Prism, Sapphire, vivid Red through Magenta, or Mono.
-- **Personality:** Default or GLaDOS.
-- **Voice:** live words as you speak, spoken answers ([in the language of the answer](#voice-and-languages)), automatic end-of-speech detection (on by default), and optional follow-up listening.
-- **Wake word:** say "Hey Jarvis" or import your own `.onnx` model (up to two words), trained with [LiveKit WakeWord 2](https://github.com/livekit/livekit-wakeword). Listens on-device, keeps your music playing, and lets you set how strict it is.
-- **Glow** (optional): a smooth moving inner edge and a soft outer glow while listening or thinking.
-- **Floating bubble:** Off, When minimized, or Always on (stays on screen and can be tucked into the side edge as a pull handle). Seven designs for Neural and Material, four for Terminal.
-- **Home screen widgets:** talk or type to the assistant from your home screen.
-- **App icon & logo:** rounded two-star icon sized like the stock Google apps, with a matching gear icon for Assistant Settings and a dark-mode background.
-- **Actions:** navigation, Google Search answers with sources, and a built-in photo/file picker. Google Maps' saved Home and Work need the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer).
-- **Weather** (from 1.1.20): ask "What's the weather?" or "Will it rain tomorrow in London?". Works with free API keys. Weather by [Open-Meteo](https://open-meteo.com/), city names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Your position, rounded to about 1 km, is sent to them only when you ask for the weather where you are.
-- **Car controls** (BYD Destroyer 05 only): temperature, fan, A/C, recirculation, airflow, and defrost (side mirrors too) by voice. Needs [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services).
-- **Camera:** take a photo, video, night photo, or timelapse by voice. Needs [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera).
-- **Steering-wheel button** (single press, double press, or press and hold) and default assistant, even on head units that hide those settings (one-time ADB permission).
-- **Close automatically** after a song starts, an answer, or a problem (off by default; a touch keeps it open).
-- **Updates:** daily checks and one-tap install in Settings › Updates, with a direct GitHub link if reinstalling is needed. Optional **Get test versions** toggle.
-- **Troubleshooting:** Settings › Troubleshooting › Save log file writes a diagnostic report to Download.
-- **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย, Bahasa Indonesia (from 1.1.20). Want yours? Open an issue.
 
-## Future Plans
-1. New assistant styles
+- **Voice:** speak or type, and hear the answer in its own language.
+- **Wake word:** "Hey Jarvis", or [make your own](https://github.com/darkfakinaway69/livekit-wakeword-maker).
+- **Styles:** Neural, Material and Terminal, in many colors.
+- **Bubble and widgets:** open it from any screen or from the home screen.
+- **Steering wheel button:** single press, double press or hold.
+- **Weather** (from 1.1.20): by [Open-Meteo](https://open-meteo.com/), city names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Your position, rounded to about 1 km, is only sent when you ask for the weather where you are.
+- **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย, Bahasa Indonesia (from 1.1.20).
 
-## Setup
-1. Install the APK.
+## Install
+
+1. Download the APK from [Releases](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant/releases) and install it.
 2. Get a free API key at [Google AI Studio](https://aistudio.google.com/apikey) and paste it in Settings.
-3. In **Buttons & system access**, set up the voice button and default assistant.
-4. **BYD DiLink: untick the app under Disable Autostart. DON'T FORGET TO DO THIS AFTER EVERY UPDATE OR ELSE BUTTON WILL STOP WORKING.**
+3. Set up the button under **Buttons & system access**.
+4. On BYD, untick the app under **Disable Autostart**. Do this again after every update, or the button stops working.
 
-## Apps that work with the assistant
-All optional:
+## Works with
 
-| For | Get | What it adds |
-|---|---|---|
-| **Navigation** | [Google Maps patches](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) | "Navigate home" and "Navigate to work" use the places saved in Google Maps, and Maps' Gemini button opens the assistant. |
-| **Music** | [YouTube Music & Spotify patches](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) | Songs play in the background with a "now playing" card. Needs the **Assistant autoplay** patch (not yet tested with Spotify). |
-| **Spoken answers** | **First choice: [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer)** (81 languages and variants). Otherwise [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/), then other voice apps such as [RHVoice](https://f-droid.org/packages/com.github.olga_yakovleva.rhvoice.android/) | Reads answers aloud with a voice on your device. Without one, Gemini's voice is used: slower, and it uses your API key. |
-| **Climate** | [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) | Temperature, fan, A/C, airflow, and defrost by voice. BYD Destroyer 05 only. |
-| **Camera** | [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) | Photos, videos, night photos, and timelapses by voice. BYD Destroyer 05 only. |
+All optional.
 
-Pick your navigation and music apps in Settings › Apps. Without a patch, YouTube Music and Spotify open on the screen to play. Pick the voice in Settings › **Voice & languages** (in 1.1.19: Settings › Answers).
+| For | Get |
+|---|---|
+| Climate by voice | [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) |
+| Photos and videos by voice | [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) |
+| Navigate home or to work | [Google Maps patches](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) |
+| Songs in the background | [YouTube Music and Spotify patches](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) with **Assistant autoplay** |
+| A better voice | [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer), or [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/) |
 
 <details>
 <summary><b>For developers:</b> make a patch for your music app</summary>
@@ -142,22 +106,11 @@ Working examples: the "Assistant autoplay" patch for YouTube Music and Spotify i
 </details>
 
 ## Voice and languages
-*New in 1.1.20, available now as a test version (Settings › Updates › **Get test versions**).*
 
-**You don't have to set anything.** Ask in Indonesian and you hear an Indonesian voice. Ask in English and you hear an English one.
-
-To change it, open Settings › **Voice & languages**:
-
-| Setting | What it does |
-|---|---|
-| **Voice** | Who reads the answers: a voice app on your device, or Gemini. |
-| **Voice languages** | Tick the languages you use and drag your main one to the top. Answers are then read only in these. |
-| **Gemini's voice as a backup** | Reads the answer when your voice app can't. |
-
-**Wrong accent?** Tick only the languages you use. If the assistant isn't sure about an answer, it uses your main language.
+From 1.1.20 (now a test version) you don't have to set anything: the voice follows the language of the answer. Wrong accent? In **Settings → Voice & languages**, tick only the languages you use and drag your main one to the top.
 
 ## Credits
-- Google Sans font: SIL OFL 1.1 · Material Symbols: Apache 2.0 · LiveKit WakeWord: Apache 2.0
-- Button access idea: [kangrio/Assistant](https://github.com/kangrio/Assistant) (MIT)
 
-Not affiliated with Google. "Gemini" is a trademark of Google LLC.
+Google Sans (SIL OFL 1.1), Material Symbols and LiveKit WakeWord (Apache 2.0). Button access idea: [kangrio/Assistant](https://github.com/kangrio/Assistant) (MIT).
+
+Not affiliated with BYD or Google. "Gemini" is a trademark of Google LLC. More apps and patches: [darkfakinaway69](https://github.com/darkfakinaway69).
