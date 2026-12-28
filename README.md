@@ -83,6 +83,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Home screen widgets:** talk or type to the assistant from your home screen.
 - **App icon & logo:** rounded two-star icon sized like the stock Google apps, with a matching gear icon for Assistant Settings and a dark-mode background.
 - **Actions:** navigation, Google Search answers with sources, and a built-in photo/file picker. Google Maps' saved Home and Work need the "Saved Home and Work" patch from [google-maps-automotive-for-byd-destroyer](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer).
+- **Weather** (from 1.1.20): ask "What's the weather?" or "Will it rain tomorrow in London?". Works with free API keys. Weather by [Open-Meteo](https://open-meteo.com/), city names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Your position, rounded to about 1 km, is sent to them only when you ask for the weather where you are.
 - **Car controls** (BYD Destroyer 05 only): temperature, fan, A/C, recirculation, airflow, and defrost (side mirrors too) by voice. Needs [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services).
 - **Camera:** take a photo, video, night photo, or timelapse by voice. Needs [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera).
 - **Steering-wheel button** (single press, double press, or press and hold) and default assistant, even on head units that hide those settings (one-time ADB permission).
