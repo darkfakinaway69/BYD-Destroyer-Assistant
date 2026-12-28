@@ -2,7 +2,7 @@
 
 A Gemini voice assistant that opens over any screen. It uses your own free API key and needs no Google services.
 
-Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support other cars too: [send me your car's logs](https://github.com/darkfakinaway69/BYD-Destroyer-Services#get-your-car-supported).
+Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, Android 10). Will work fine with other models too except features which requires [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services)  . I'd like to support other cars too: [send me your car's logs](https://github.com/darkfakinaway69/BYD-Destroyer-Services#get-your-car-supported).
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/darkfakinaway69)
 
