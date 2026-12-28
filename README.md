@@ -153,14 +153,14 @@ Settings › Answers › **Voice language** lists the languages of your voice ap
 |---|---|
 | **Automatic** (default) | Each answer in its own language. |
 | **One language** | Every answer with that voice, also answers in other languages. |
-| **Several languages** | Each answer in whichever of them it's written in. The first one you ticked also reads everything else. |
+| **Several languages** | Each answer in whichever of them it's written in. Drag them into the order you like: the one at the top also reads everything else. |
 
 **2. The assistant recognizes the answer's language**
 
 - **Languages with their own alphabet**, such as Thai, Russian, Chinese, or Arabic, are told apart by their letters.
 - **Languages with Latin letters** are told apart by their common small words, such as "the", "yang", or "und".
 - **Casual answers** ("Sige, tapos na", "Klar, mach ich"), with the small words people use when chatting, are also recognized in English, Spanish, Portuguese, Filipino, German, French, Italian, Indonesian, and Malay.
-- **Answers too short to tell**, such as "OK!", are read in the language of your question. If that's unclear too, the assistant uses your car's language, or the first language you ticked if you ticked several.
+- **Answers too short to tell**, such as "OK!", are read in the language of your question. If that's unclear too, the assistant uses your car's language, or the highest one in your list if you ticked several.
 
 **3. A voice that has the language reads it**
 
