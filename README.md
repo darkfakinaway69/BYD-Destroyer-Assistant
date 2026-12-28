@@ -76,7 +76,7 @@ key. Made for Android 10+ devices **without Google services**. Tested on a BYD D
 - **Terminal variants:** GLaDOS (pulsing amber eye), Phosphor (softened CRT scanlines), Ice (clean mainframe), CMD, and PowerShell, each with dark and light modes.
 - **Themes & colors:** Automatic, Light, Dark, or AMOLED black (Classic, Material Expressive, and Terminal). Pick Dusty Nebula (default), Nebula, Aurora, Prism, Sapphire, vivid Red through Magenta, or Mono.
 - **Personality:** Default or GLaDOS.
-- **Voice:** live words as you speak, spoken answers ([each in its own language](#how-spoken-answers-pick-their-language), if your voice app has it), automatic end-of-speech detection (on by default), and optional follow-up listening.
+- **Voice:** live words as you speak, spoken answers ([in the language of the answer](#voice-and-languages)), automatic end-of-speech detection (on by default), and optional follow-up listening.
 - **Wake word:** say "Hey Jarvis" or import your own `.onnx` model (up to two words), trained with [LiveKit WakeWord 2](https://github.com/livekit/livekit-wakeword). Listens on-device, keeps your music playing, and lets you set how strict it is.
 - **Glow** (optional): a smooth moving inner edge and a soft outer glow while listening or thinking.
 - **Floating bubble:** Off, When minimized, or Always on (stays on screen and can be tucked into the side edge as a pull handle). Seven designs for Neural and Material, four for Terminal.
@@ -111,7 +111,7 @@ All optional:
 | **Climate** | [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) | Temperature, fan, A/C, airflow, and defrost by voice. BYD Destroyer 05 only. |
 | **Camera** | [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) | Photos, videos, night photos, and timelapses by voice. BYD Destroyer 05 only. |
 
-Pick your navigation and music apps in Settings › Apps. Without a patch, YouTube Music and Spotify open on the screen to play. Pick the voice in Settings › Answers › Voice, and the voice app and its languages under **Voice app** and **Voice language** below it.
+Pick your navigation and music apps in Settings › Apps. Without a patch, YouTube Music and Spotify open on the screen to play. Pick the voice in Settings › **Voice & languages** (in 1.1.19: Settings › Answers).
 
 <details>
 <summary><b>For developers:</b> make a patch for your music app</summary>
@@ -140,38 +140,20 @@ Working examples: the "Assistant autoplay" patch for YouTube Music and Spotify i
 
 </details>
 
-## How spoken answers pick their language
+## Voice and languages
 *New in 1.1.20, available now as a test version (Settings › Updates › **Get test versions**).*
 
-Ask in Indonesian and hear an Indonesian voice, then ask in English and hear an English one. The assistant picks the language again for every answer, on your device and without internet.
+**You don't have to set anything.** Ask in Indonesian and you hear an Indonesian voice. Ask in English and you hear an English one.
 
-**1. Choose the languages (optional)**
+To change it, open Settings › **Voice & languages**:
 
-Settings › Answers › **Voice language** lists the languages of your voice app:
-
-| You choose | What you hear |
+| Setting | What it does |
 |---|---|
-| **Automatic** (default) | Each answer in its own language. |
-| **One language** | Every answer with that voice, also answers in other languages. |
-| **Several languages** | Each answer in whichever of them it's written in. Drag them into the order you like: the one at the top also reads everything else. |
+| **Voice** | Who reads the answers: a voice app on your device, or Gemini. |
+| **Voice languages** | Tick the languages you use and drag your main one to the top. Answers are then read only in these. |
+| **Gemini's voice as a backup** | Reads the answer when your voice app can't. |
 
-**2. The assistant recognizes the answer's language**
-
-- **Languages with their own alphabet**, such as Thai, Russian, Chinese, or Arabic, are told apart by their letters.
-- **Languages with Latin letters** are told apart by their common small words, such as "the", "yang", or "und".
-- **Casual answers** ("Sige, tapos na", "Klar, mach ich"), with the small words people use when chatting, are also recognized in English, Spanish, Portuguese, Filipino, German, French, Italian, Indonesian, and Malay.
-- **Answers too short to tell**, such as "OK!", are read in the language of your question. If that's unclear too, the assistant uses your car's language, or the highest one in your list if you ticked several.
-
-**3. A voice that has the language reads it**
-
-1. Your voice app, if it has the language.
-2. If not, [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) or Google's own text-to-speech, if installed.
-3. If not, Gemini's voice, which starts a little later. With Voice set to **This device's voice**, your voice app reads the answer anyway and may sound wrong.
-
-**Good to know**
-- Some languages need a download in the voice app first. The list marks them.
-- With Voice set to **Gemini's voice**, the Voice language setting isn't used.
-- Very short answers and answers full of song titles or names can still get the wrong voice. Ticking only the languages you use helps.
+**Wrong accent?** Tick only the languages you use. If the assistant isn't sure about an answer, it uses your main language.
 
 ## Credits
 - Google Sans font: SIL OFL 1.1 · Material Symbols: Apache 2.0 · LiveKit WakeWord: Apache 2.0
