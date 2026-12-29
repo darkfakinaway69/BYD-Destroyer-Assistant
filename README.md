@@ -53,6 +53,7 @@ Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, An
 
 - **Voice:** speak or type, and hear the answer in its own language.
 - **Wake word:** "Hey Jarvis", or [make your own](https://github.com/darkfakinaway69/livekit-wakeword-maker).
+- **Personalities** (from 1.1.20): Default, Formal, Friend, Stoic, JARVIS, GLaDOS, Loyal Servant, Annoyed, Noir Detective, Pirate or Brainrot. Pick one in **Settings → Personality**.
 - **Styles:** Neural, Material and Terminal, in many colors.
 - **Bubble and widgets:** open it from any screen or from the home screen.
 - **Steering wheel button:** single press, double press or hold.
