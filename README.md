@@ -73,6 +73,7 @@ Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, An
 - **Bubble and widgets:** open it from any screen or from the home screen.
 - **Steering wheel button:** single press, double press or hold.
 - **Weather**: by [Open-Meteo](https://open-meteo.com/), city names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Your position, rounded to about 1 km, is only sent when you ask for the weather where you are.
+- **Rust core:** from version 1.1.21, the app is made with [Rust](https://www.rust-lang.org/) as its core, with Kotlin on top for the screens.
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย, Bahasa Indonesia.
 
 ## Install
