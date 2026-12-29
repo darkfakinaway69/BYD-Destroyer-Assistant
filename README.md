@@ -66,7 +66,7 @@ Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, An
 
 ## Features
 
-- **Voice:** speak or type, and hear the answer in its own language. Gemini's own voice takes a moment to start, so for faster spoken answers use [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer).
+- **Voice:** speak or type, and hear the answer in its own language. Gemini's own voice takes a moment to start, so for faster spoken answers use [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer). Other text-to-speech apps work too, like [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/).
 - **Wake word:** "Hey Jarvis", or [make your own](https://github.com/darkfakinaway69/livekit-wakeword-maker).
 - **Personalities**: Default, Formal, Friend, Stoic, JARVIS, GLaDOS, Loyal Servant, Annoyed, Noir Detective, Pirate or Brainrot. Pick one in **Settings → Personality**.
 - **Styles:** Neural, Material and Terminal, in many colors.
