@@ -8,44 +8,59 @@ Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, An
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
-| **Neural** | <img src="docs/screenshots/neural_listening-13.webp" alt="Neural, listening"> | <img src="docs/screenshots/neural_answered-13.webp" alt="Neural, with an answer"> | <img src="docs/screenshots/neural_picker-13.webp" alt="Neural, file picker"> |
-| **Neural: Destroyer (Cosmos black)** | <img src="docs/screenshots/destroyer_cosmos_black_listening-1.webp" alt="Neural: Destroyer (Cosmos black), listening"> | <img src="docs/screenshots/destroyer_cosmos_black_answered-1.webp" alt="Neural: Destroyer (Cosmos black), with an answer"> | <img src="docs/screenshots/destroyer_cosmos_black_picker-1.webp" alt="Neural: Destroyer (Cosmos black), file picker"> |
-| **Material** | <img src="docs/screenshots/material_listening-13.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-13.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-13.webp" alt="Material, file picker"> |
+| **Neural** | <img src="docs/screenshots/neural_listening-15.webp" alt="Neural, listening"> | <img src="docs/screenshots/neural_answered-15.webp" alt="Neural, with an answer"> | <img src="docs/screenshots/neural_picker-15.webp" alt="Neural, file picker"> |
+| **Neural: Destroyer (Cosmos black)** | <img src="docs/screenshots/destroyer_cosmos_black_listening-15.webp" alt="Neural: Destroyer (Cosmos black), listening"> | <img src="docs/screenshots/destroyer_cosmos_black_answered-15.webp" alt="Neural: Destroyer (Cosmos black), with an answer"> | <img src="docs/screenshots/destroyer_cosmos_black_picker-15.webp" alt="Neural: Destroyer (Cosmos black), file picker"> |
+| **Material** | <img src="docs/screenshots/material_listening-15.webp" alt="Material, listening"> | <img src="docs/screenshots/material_answered-15.webp" alt="Material, with an answer"> | <img src="docs/screenshots/material_picker-15.webp" alt="Material, file picker"> |
+| **Material: Seagull (Sprout green)** | <img src="docs/screenshots/seagull_sprout_green_light_listening-15.webp" alt="Material: Seagull (Sprout green), listening"> | <img src="docs/screenshots/seagull_sprout_green_light_answered-15.webp" alt="Material: Seagull (Sprout green), with an answer"> | <img src="docs/screenshots/seagull_sprout_green_light_picker-15.webp" alt="Material: Seagull (Sprout green), file picker"> |
 
 <details>
 <summary><b>More Destroyer colors:</b> Harbor grey (dark & light mode), Arctic white, Quartz blue</summary>
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
-| **Destroyer: Harbor grey (dark mode)** | <img src="docs/screenshots/destroyer_harbor_grey_dark_listening-1.webp" alt="Destroyer: Harbor grey (dark mode), listening"> | <img src="docs/screenshots/destroyer_harbor_grey_dark_answered-1.webp" alt="Destroyer: Harbor grey (dark mode), with an answer"> | <img src="docs/screenshots/destroyer_harbor_grey_dark_picker-1.webp" alt="Destroyer: Harbor grey (dark mode), file picker"> |
-| **Destroyer: Harbor grey (light mode)** | <img src="docs/screenshots/destroyer_harbor_grey_light_listening-1.webp" alt="Destroyer: Harbor grey (light mode), listening"> | <img src="docs/screenshots/destroyer_harbor_grey_light_answered-1.webp" alt="Destroyer: Harbor grey (light mode), with an answer"> | <img src="docs/screenshots/destroyer_harbor_grey_light_picker-1.webp" alt="Destroyer: Harbor grey (light mode), file picker"> |
-| **Destroyer: Arctic white** | <img src="docs/screenshots/destroyer_arctic_white_listening-1.webp" alt="Destroyer: Arctic white, listening"> | <img src="docs/screenshots/destroyer_arctic_white_answered-1.webp" alt="Destroyer: Arctic white, with an answer"> | <img src="docs/screenshots/destroyer_arctic_white_picker-1.webp" alt="Destroyer: Arctic white, file picker"> |
-| **Destroyer: Quartz blue** | <img src="docs/screenshots/destroyer_quartz_blue_listening-1.webp" alt="Destroyer: Quartz blue, listening"> | <img src="docs/screenshots/destroyer_quartz_blue_answered-1.webp" alt="Destroyer: Quartz blue, with an answer"> | <img src="docs/screenshots/destroyer_quartz_blue_picker-1.webp" alt="Destroyer: Quartz blue, file picker"> |
+| **Destroyer: Harbor grey (dark mode)** | <img src="docs/screenshots/destroyer_harbor_grey_dark_listening-15.webp" alt="Destroyer: Harbor grey (dark mode), listening"> | <img src="docs/screenshots/destroyer_harbor_grey_dark_answered-15.webp" alt="Destroyer: Harbor grey (dark mode), with an answer"> | <img src="docs/screenshots/destroyer_harbor_grey_dark_picker-15.webp" alt="Destroyer: Harbor grey (dark mode), file picker"> |
+| **Destroyer: Harbor grey (light mode)** | <img src="docs/screenshots/destroyer_harbor_grey_light_listening-15.webp" alt="Destroyer: Harbor grey (light mode), listening"> | <img src="docs/screenshots/destroyer_harbor_grey_light_answered-15.webp" alt="Destroyer: Harbor grey (light mode), with an answer"> | <img src="docs/screenshots/destroyer_harbor_grey_light_picker-15.webp" alt="Destroyer: Harbor grey (light mode), file picker"> |
+| **Destroyer: Arctic white** | <img src="docs/screenshots/destroyer_arctic_white_listening-15.webp" alt="Destroyer: Arctic white, listening"> | <img src="docs/screenshots/destroyer_arctic_white_answered-15.webp" alt="Destroyer: Arctic white, with an answer"> | <img src="docs/screenshots/destroyer_arctic_white_picker-15.webp" alt="Destroyer: Arctic white, file picker"> |
+| **Destroyer: Quartz blue** | <img src="docs/screenshots/destroyer_quartz_blue_listening-15.webp" alt="Destroyer: Quartz blue, listening"> | <img src="docs/screenshots/destroyer_quartz_blue_answered-15.webp" alt="Destroyer: Quartz blue, with an answer"> | <img src="docs/screenshots/destroyer_quartz_blue_picker-15.webp" alt="Destroyer: Quartz blue, file picker"> |
 
 </details>
 
 <details>
-<summary><b>More Terminal variants:</b> GLaDOS, Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
+<summary><b>More Seagull colors:</b> Sprout green (dark mode), Delan black, Apricity white, Seashell pink, Arctic blue (dark & light mode)</summary>
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
-| **Terminal: GLaDOS (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-13.webp" alt="Terminal: GLaDOS (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-13.webp" alt="Terminal: GLaDOS (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-13.webp" alt="Terminal: GLaDOS (dark mode), file picker"> |
-| **Terminal: GLaDOS (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-13.webp" alt="Terminal: GLaDOS (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-13.webp" alt="Terminal: GLaDOS (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-13.webp" alt="Terminal: GLaDOS (light mode), file picker"> |
-| **Terminal: Phosphor green (dark mode)** | <img src="docs/screenshots/terminal_phosphor_listening-13.webp" alt="Terminal: Phosphor green (dark mode), listening"> | <img src="docs/screenshots/terminal_phosphor_answered-13.webp" alt="Terminal: Phosphor green (dark mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-13.webp" alt="Terminal: Phosphor green (dark mode), file picker"> |
-| **Terminal: Phosphor green (light mode)** | <img src="docs/screenshots/terminal_phosphor_light_listening-13.webp" alt="Terminal: Phosphor green (light mode), listening"> | <img src="docs/screenshots/terminal_phosphor_light_answered-13.webp" alt="Terminal: Phosphor green (light mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_light_picker-13.webp" alt="Terminal: Phosphor green (light mode), file picker"> |
-| **Terminal: Ice (dark mode)** | <img src="docs/screenshots/terminal_ice_listening-13.webp" alt="Terminal: Ice (dark mode), listening"> | <img src="docs/screenshots/terminal_ice_answered-13.webp" alt="Terminal: Ice (dark mode), with an answer"> | <img src="docs/screenshots/terminal_ice_picker-13.webp" alt="Terminal: Ice (dark mode), file picker"> |
-| **Terminal: Ice (light mode)** | <img src="docs/screenshots/terminal_ice_light_listening-13.webp" alt="Terminal: Ice (light mode), listening"> | <img src="docs/screenshots/terminal_ice_light_answered-13.webp" alt="Terminal: Ice (light mode), with an answer"> | <img src="docs/screenshots/terminal_ice_light_picker-13.webp" alt="Terminal: Ice (light mode), file picker"> |
-| **Terminal: CMD (dark mode)** | <img src="docs/screenshots/terminal_mono_listening-13.webp" alt="Terminal: CMD (dark mode), listening"> | <img src="docs/screenshots/terminal_mono_answered-13.webp" alt="Terminal: CMD (dark mode), with an answer"> | <img src="docs/screenshots/terminal_mono_picker-13.webp" alt="Terminal: CMD (dark mode), file picker"> |
-| **Terminal: CMD (light mode)** | <img src="docs/screenshots/terminal_mono_light_listening-13.webp" alt="Terminal: CMD (light mode), listening"> | <img src="docs/screenshots/terminal_mono_light_answered-13.webp" alt="Terminal: CMD (light mode), with an answer"> | <img src="docs/screenshots/terminal_mono_light_picker-13.webp" alt="Terminal: CMD (light mode), file picker"> |
-| **Terminal: PowerShell (dark mode)** | <img src="docs/screenshots/terminal_shell_listening-13.webp" alt="Terminal: PowerShell (dark mode), listening"> | <img src="docs/screenshots/terminal_shell_answered-13.webp" alt="Terminal: PowerShell (dark mode), with an answer"> | <img src="docs/screenshots/terminal_shell_picker-13.webp" alt="Terminal: PowerShell (dark mode), file picker"> |
-| **Terminal: PowerShell (light mode)** | <img src="docs/screenshots/terminal_shell_light_listening-13.webp" alt="Terminal: PowerShell (light mode), listening"> | <img src="docs/screenshots/terminal_shell_light_answered-13.webp" alt="Terminal: PowerShell (light mode), with an answer"> | <img src="docs/screenshots/terminal_shell_light_picker-13.webp" alt="Terminal: PowerShell (light mode), file picker"> |
+| **Seagull: Sprout green (dark mode)** | <img src="docs/screenshots/seagull_sprout_green_dark_listening-15.webp" alt="Seagull: Sprout green (dark mode), listening"> | <img src="docs/screenshots/seagull_sprout_green_dark_answered-15.webp" alt="Seagull: Sprout green (dark mode), with an answer"> | <img src="docs/screenshots/seagull_sprout_green_dark_picker-15.webp" alt="Seagull: Sprout green (dark mode), file picker"> |
+| **Seagull: Delan black** | <img src="docs/screenshots/seagull_delan_black_listening-15.webp" alt="Seagull: Delan black, listening"> | <img src="docs/screenshots/seagull_delan_black_answered-15.webp" alt="Seagull: Delan black, with an answer"> | <img src="docs/screenshots/seagull_delan_black_picker-15.webp" alt="Seagull: Delan black, file picker"> |
+| **Seagull: Apricity white** | <img src="docs/screenshots/seagull_apricity_white_listening-15.webp" alt="Seagull: Apricity white, listening"> | <img src="docs/screenshots/seagull_apricity_white_answered-15.webp" alt="Seagull: Apricity white, with an answer"> | <img src="docs/screenshots/seagull_apricity_white_picker-15.webp" alt="Seagull: Apricity white, file picker"> |
+| **Seagull: Seashell pink** | <img src="docs/screenshots/seagull_seashell_pink_listening-15.webp" alt="Seagull: Seashell pink, listening"> | <img src="docs/screenshots/seagull_seashell_pink_answered-15.webp" alt="Seagull: Seashell pink, with an answer"> | <img src="docs/screenshots/seagull_seashell_pink_picker-15.webp" alt="Seagull: Seashell pink, file picker"> |
+| **Seagull: Arctic blue (dark mode)** | <img src="docs/screenshots/seagull_arctic_blue_dark_listening-15.webp" alt="Seagull: Arctic blue (dark mode), listening"> | <img src="docs/screenshots/seagull_arctic_blue_dark_answered-15.webp" alt="Seagull: Arctic blue (dark mode), with an answer"> | <img src="docs/screenshots/seagull_arctic_blue_dark_picker-15.webp" alt="Seagull: Arctic blue (dark mode), file picker"> |
+| **Seagull: Arctic blue (light mode)** | <img src="docs/screenshots/seagull_arctic_blue_light_listening-15.webp" alt="Seagull: Arctic blue (light mode), listening"> | <img src="docs/screenshots/seagull_arctic_blue_light_answered-15.webp" alt="Seagull: Arctic blue (light mode), with an answer"> | <img src="docs/screenshots/seagull_arctic_blue_light_picker-15.webp" alt="Seagull: Arctic blue (light mode), file picker"> |
+
+</details>
+
+<details>
+<summary><b>Terminal variants:</b> GLaDOS, Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
+
+| | Listening | Answered | File picker |
+|---|---|---|---|
+| **Terminal: GLaDOS (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-15.webp" alt="Terminal: GLaDOS (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-15.webp" alt="Terminal: GLaDOS (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-15.webp" alt="Terminal: GLaDOS (dark mode), file picker"> |
+| **Terminal: GLaDOS (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-15.webp" alt="Terminal: GLaDOS (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-15.webp" alt="Terminal: GLaDOS (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-15.webp" alt="Terminal: GLaDOS (light mode), file picker"> |
+| **Terminal: Phosphor green (dark mode)** | <img src="docs/screenshots/terminal_phosphor_listening-15.webp" alt="Terminal: Phosphor green (dark mode), listening"> | <img src="docs/screenshots/terminal_phosphor_answered-15.webp" alt="Terminal: Phosphor green (dark mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-15.webp" alt="Terminal: Phosphor green (dark mode), file picker"> |
+| **Terminal: Phosphor green (light mode)** | <img src="docs/screenshots/terminal_phosphor_light_listening-15.webp" alt="Terminal: Phosphor green (light mode), listening"> | <img src="docs/screenshots/terminal_phosphor_light_answered-15.webp" alt="Terminal: Phosphor green (light mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_light_picker-15.webp" alt="Terminal: Phosphor green (light mode), file picker"> |
+| **Terminal: Ice (dark mode)** | <img src="docs/screenshots/terminal_ice_listening-15.webp" alt="Terminal: Ice (dark mode), listening"> | <img src="docs/screenshots/terminal_ice_answered-15.webp" alt="Terminal: Ice (dark mode), with an answer"> | <img src="docs/screenshots/terminal_ice_picker-15.webp" alt="Terminal: Ice (dark mode), file picker"> |
+| **Terminal: Ice (light mode)** | <img src="docs/screenshots/terminal_ice_light_listening-15.webp" alt="Terminal: Ice (light mode), listening"> | <img src="docs/screenshots/terminal_ice_light_answered-15.webp" alt="Terminal: Ice (light mode), with an answer"> | <img src="docs/screenshots/terminal_ice_light_picker-15.webp" alt="Terminal: Ice (light mode), file picker"> |
+| **Terminal: CMD (dark mode)** | <img src="docs/screenshots/terminal_mono_listening-15.webp" alt="Terminal: CMD (dark mode), listening"> | <img src="docs/screenshots/terminal_mono_answered-15.webp" alt="Terminal: CMD (dark mode), with an answer"> | <img src="docs/screenshots/terminal_mono_picker-15.webp" alt="Terminal: CMD (dark mode), file picker"> |
+| **Terminal: CMD (light mode)** | <img src="docs/screenshots/terminal_mono_light_listening-15.webp" alt="Terminal: CMD (light mode), listening"> | <img src="docs/screenshots/terminal_mono_light_answered-15.webp" alt="Terminal: CMD (light mode), with an answer"> | <img src="docs/screenshots/terminal_mono_light_picker-15.webp" alt="Terminal: CMD (light mode), file picker"> |
+| **Terminal: PowerShell (dark mode)** | <img src="docs/screenshots/terminal_shell_listening-15.webp" alt="Terminal: PowerShell (dark mode), listening"> | <img src="docs/screenshots/terminal_shell_answered-15.webp" alt="Terminal: PowerShell (dark mode), with an answer"> | <img src="docs/screenshots/terminal_shell_picker-15.webp" alt="Terminal: PowerShell (dark mode), file picker"> |
+| **Terminal: PowerShell (light mode)** | <img src="docs/screenshots/terminal_shell_light_listening-15.webp" alt="Terminal: PowerShell (light mode), listening"> | <img src="docs/screenshots/terminal_shell_light_answered-15.webp" alt="Terminal: PowerShell (light mode), with an answer"> | <img src="docs/screenshots/terminal_shell_light_picker-15.webp" alt="Terminal: PowerShell (light mode), file picker"> |
 
 </details>
 
 <details>
 <summary><b>Settings screenshots:</b> Material, Neural, Terminal</summary>
 
-![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-14.webp)
+![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-15.webp)
 
 </details>
 
@@ -53,12 +68,12 @@ Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, An
 
 - **Voice:** speak or type, and hear the answer in its own language.
 - **Wake word:** "Hey Jarvis", or [make your own](https://github.com/darkfakinaway69/livekit-wakeword-maker).
-- **Personalities** (from 1.1.20): Default, Formal, Friend, Stoic, JARVIS, GLaDOS, Loyal Servant, Annoyed, Noir Detective, Pirate or Brainrot. Pick one in **Settings → Personality**.
+- **Personalities**: Default, Formal, Friend, Stoic, JARVIS, GLaDOS, Loyal Servant, Annoyed, Noir Detective, Pirate or Brainrot. Pick one in **Settings → Personality**.
 - **Styles:** Neural, Material and Terminal, in many colors.
 - **Bubble and widgets:** open it from any screen or from the home screen.
 - **Steering wheel button:** single press, double press or hold.
-- **Weather** (from 1.1.20): by [Open-Meteo](https://open-meteo.com/), city names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Your position, rounded to about 1 km, is only sent when you ask for the weather where you are.
-- **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย, Bahasa Indonesia (from 1.1.20).
+- **Weather**: by [Open-Meteo](https://open-meteo.com/), city names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Your position, rounded to about 1 km, is only sent when you ask for the weather where you are.
+- **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย, Bahasa Indonesia.
 
 ## Install
 
@@ -108,7 +123,7 @@ Working examples: the "Assistant autoplay" patch for YouTube Music and Spotify i
 
 ## Voice and languages
 
-From 1.1.20 (now a test version) you don't have to set anything: the voice follows the language of the answer. Wrong accent? In **Settings → Voice & languages**, tick only the languages you use and drag your main one to the top.
+You don't have to set anything: the voice follows the language of the answer. Wrong accent? In **Settings → Voice & languages**, tick only the languages you use and drag your main one to the top.
 
 ## Credits
 
