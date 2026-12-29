@@ -66,7 +66,7 @@ Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, An
 
 ## Features
 
-- **Voice:** speak or type, and hear the answer in its own language. Gemini's own voice takes a moment to start, so for faster spoken answers use [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer). Other text-to-speech apps work too, like [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/).
+- **Voice:** speak or type, and hear the answer in its own language. Gemini's own voice takes a moment to start, so for faster spoken answers use [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) (preferred). Other text-to-speech apps work too, like [BYD Destroyer Voice](https://github.com/darkfakinaway69/BYD-Destroyer-Voice), which comes with a GLaDOS voice, or [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/).
 - **Wake word:** "Hey Jarvis", or [make your own](https://github.com/darkfakinaway69/livekit-wakeword-maker).
 - **Personalities**: Default, Formal, Friend, Stoic, JARVIS, GLaDOS, Loyal Servant, Annoyed, Noir Detective, Pirate or Brainrot. Pick one in **Settings → Personality**.
 - **Styles:** Neural, Material and Terminal, in many colors.
@@ -92,7 +92,7 @@ All optional.
 | Photos and videos by voice | [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) |
 | Navigate home or to work | [Google Maps patches](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) |
 | Songs in the background | [YouTube Music and Spotify patches](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) with **Assistant autoplay** |
-| A better voice | [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer), or [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/) |
+| A better voice | [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) (preferred), [BYD Destroyer Voice](https://github.com/darkfakinaway69/BYD-Destroyer-Voice) or [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/) |
 
 <details>
 <summary><b>For developers:</b> make a patch for your music app</summary>
