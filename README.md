@@ -69,9 +69,11 @@ Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, An
 - **Voice:** speak or type, and hear the answer in its own language. Gemini's own voice takes a moment to start, so for faster spoken answers use [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) (preferred). Other text-to-speech apps work too, like [BYD Destroyer Voice](https://github.com/darkfakinaway69/BYD-Destroyer-Voice), which comes with a GLaDOS voice, or [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/).
 - **Wake word:** "Hey Jarvis", or [make your own](https://github.com/darkfakinaway69/livekit-wakeword-maker).
 - **Personalities**: Default, Formal, Friend, Stoic, JARVIS, GLaDOS, Loyal Servant, Annoyed, Noir Detective, Pirate or Brainrot. Pick one in **Settings → Personality**.
+- **Pronouns**: JARVIS, Formal and Loyal Servant can call you by a title. With one of them picked, set she/her, he/him or they/them in **Settings → Pronouns**; when it isn't set, nothing is assumed.
 - **Styles:** Neural, Material and Terminal, in many colors.
 - **Bubble and widgets:** open it from any screen or from the home screen.
 - **Steering wheel button:** single press, double press or hold.
+- **Music controls**: pause, resume, next, previous, and "What song is this?". The song's name needs a patched music app or the optional ADB access (**Settings → BYD → Music**).
 - **Weather**: by [Open-Meteo](https://open-meteo.com/), city names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Your position, rounded to about 1 km, is only sent when you ask for the weather where you are.
 - **Rust core:** from version 1.1.21, the app is made with [Rust](https://www.rust-lang.org/) as its core, with Kotlin on top for the screens.
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย, Bahasa Indonesia.
