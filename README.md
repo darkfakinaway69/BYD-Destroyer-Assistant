@@ -40,40 +40,40 @@ Works on Android 10 and newer. Only tested on a BYD Destroyer 05 (DiLink 3.0, An
 </details>
 
 <details>
-<summary><b>Terminal variants:</b> GLaDOS, Phosphor green, Ice, CMD, PowerShell (dark & light mode)</summary>
+<summary><b>Terminal variants:</b> GLaDOS CRT, Amber CRT, Green CRT, CMD, PowerShell (dark & light mode)</summary>
 
 | | Listening | Answered | File picker |
 |---|---|---|---|
-| **Terminal: GLaDOS (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-15.webp" alt="Terminal: GLaDOS (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-15.webp" alt="Terminal: GLaDOS (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-15.webp" alt="Terminal: GLaDOS (dark mode), file picker"> |
-| **Terminal: GLaDOS (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-15.webp" alt="Terminal: GLaDOS (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-15.webp" alt="Terminal: GLaDOS (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-15.webp" alt="Terminal: GLaDOS (light mode), file picker"> |
-| **Terminal: Phosphor green (dark mode)** | <img src="docs/screenshots/terminal_phosphor_listening-15.webp" alt="Terminal: Phosphor green (dark mode), listening"> | <img src="docs/screenshots/terminal_phosphor_answered-15.webp" alt="Terminal: Phosphor green (dark mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-15.webp" alt="Terminal: Phosphor green (dark mode), file picker"> |
-| **Terminal: Phosphor green (light mode)** | <img src="docs/screenshots/terminal_phosphor_light_listening-15.webp" alt="Terminal: Phosphor green (light mode), listening"> | <img src="docs/screenshots/terminal_phosphor_light_answered-15.webp" alt="Terminal: Phosphor green (light mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_light_picker-15.webp" alt="Terminal: Phosphor green (light mode), file picker"> |
-| **Terminal: Ice (dark mode)** | <img src="docs/screenshots/terminal_ice_listening-15.webp" alt="Terminal: Ice (dark mode), listening"> | <img src="docs/screenshots/terminal_ice_answered-15.webp" alt="Terminal: Ice (dark mode), with an answer"> | <img src="docs/screenshots/terminal_ice_picker-15.webp" alt="Terminal: Ice (dark mode), file picker"> |
-| **Terminal: Ice (light mode)** | <img src="docs/screenshots/terminal_ice_light_listening-15.webp" alt="Terminal: Ice (light mode), listening"> | <img src="docs/screenshots/terminal_ice_light_answered-15.webp" alt="Terminal: Ice (light mode), with an answer"> | <img src="docs/screenshots/terminal_ice_light_picker-15.webp" alt="Terminal: Ice (light mode), file picker"> |
-| **Terminal: CMD (dark mode)** | <img src="docs/screenshots/terminal_mono_listening-15.webp" alt="Terminal: CMD (dark mode), listening"> | <img src="docs/screenshots/terminal_mono_answered-15.webp" alt="Terminal: CMD (dark mode), with an answer"> | <img src="docs/screenshots/terminal_mono_picker-15.webp" alt="Terminal: CMD (dark mode), file picker"> |
-| **Terminal: CMD (light mode)** | <img src="docs/screenshots/terminal_mono_light_listening-15.webp" alt="Terminal: CMD (light mode), listening"> | <img src="docs/screenshots/terminal_mono_light_answered-15.webp" alt="Terminal: CMD (light mode), with an answer"> | <img src="docs/screenshots/terminal_mono_light_picker-15.webp" alt="Terminal: CMD (light mode), file picker"> |
-| **Terminal: PowerShell (dark mode)** | <img src="docs/screenshots/terminal_shell_listening-15.webp" alt="Terminal: PowerShell (dark mode), listening"> | <img src="docs/screenshots/terminal_shell_answered-15.webp" alt="Terminal: PowerShell (dark mode), with an answer"> | <img src="docs/screenshots/terminal_shell_picker-15.webp" alt="Terminal: PowerShell (dark mode), file picker"> |
-| **Terminal: PowerShell (light mode)** | <img src="docs/screenshots/terminal_shell_light_listening-15.webp" alt="Terminal: PowerShell (light mode), listening"> | <img src="docs/screenshots/terminal_shell_light_answered-15.webp" alt="Terminal: PowerShell (light mode), with an answer"> | <img src="docs/screenshots/terminal_shell_light_picker-15.webp" alt="Terminal: PowerShell (light mode), file picker"> |
+| **Terminal: GLaDOS CRT (dark mode)** | <img src="docs/screenshots/terminal_glados_listening-18.webp" alt="Terminal: GLaDOS CRT (dark mode), listening"> | <img src="docs/screenshots/terminal_glados_answered-18.webp" alt="Terminal: GLaDOS CRT (dark mode), with an answer"> | <img src="docs/screenshots/terminal_glados_picker-18.webp" alt="Terminal: GLaDOS CRT (dark mode), file picker"> |
+| **Terminal: GLaDOS CRT (light mode)** | <img src="docs/screenshots/terminal_glados_light_listening-18.webp" alt="Terminal: GLaDOS CRT (light mode), listening"> | <img src="docs/screenshots/terminal_glados_light_answered-18.webp" alt="Terminal: GLaDOS CRT (light mode), with an answer"> | <img src="docs/screenshots/terminal_glados_light_picker-18.webp" alt="Terminal: GLaDOS CRT (light mode), file picker"> |
+| **Terminal: Amber CRT (dark mode)** | <img src="docs/screenshots/terminal_ice_listening-18.webp" alt="Terminal: Amber CRT (dark mode), listening"> | <img src="docs/screenshots/terminal_ice_answered-18.webp" alt="Terminal: Amber CRT (dark mode), with an answer"> | <img src="docs/screenshots/terminal_ice_picker-18.webp" alt="Terminal: Amber CRT (dark mode), file picker"> |
+| **Terminal: Amber CRT (light mode)** | <img src="docs/screenshots/terminal_ice_light_listening-18.webp" alt="Terminal: Amber CRT (light mode), listening"> | <img src="docs/screenshots/terminal_ice_light_answered-18.webp" alt="Terminal: Amber CRT (light mode), with an answer"> | <img src="docs/screenshots/terminal_ice_light_picker-18.webp" alt="Terminal: Amber CRT (light mode), file picker"> |
+| **Terminal: Green CRT (dark mode)** | <img src="docs/screenshots/terminal_phosphor_listening-18.webp" alt="Terminal: Green CRT (dark mode), listening"> | <img src="docs/screenshots/terminal_phosphor_answered-18.webp" alt="Terminal: Green CRT (dark mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_picker-18.webp" alt="Terminal: Green CRT (dark mode), file picker"> |
+| **Terminal: Green CRT (light mode)** | <img src="docs/screenshots/terminal_phosphor_light_listening-18.webp" alt="Terminal: Green CRT (light mode), listening"> | <img src="docs/screenshots/terminal_phosphor_light_answered-18.webp" alt="Terminal: Green CRT (light mode), with an answer"> | <img src="docs/screenshots/terminal_phosphor_light_picker-18.webp" alt="Terminal: Green CRT (light mode), file picker"> |
+| **Terminal: CMD (dark mode)** | <img src="docs/screenshots/terminal_mono_listening-18.webp" alt="Terminal: CMD (dark mode), listening"> | <img src="docs/screenshots/terminal_mono_answered-18.webp" alt="Terminal: CMD (dark mode), with an answer"> | <img src="docs/screenshots/terminal_mono_picker-18.webp" alt="Terminal: CMD (dark mode), file picker"> |
+| **Terminal: CMD (light mode)** | <img src="docs/screenshots/terminal_mono_light_listening-18.webp" alt="Terminal: CMD (light mode), listening"> | <img src="docs/screenshots/terminal_mono_light_answered-18.webp" alt="Terminal: CMD (light mode), with an answer"> | <img src="docs/screenshots/terminal_mono_light_picker-18.webp" alt="Terminal: CMD (light mode), file picker"> |
+| **Terminal: PowerShell (dark mode)** | <img src="docs/screenshots/terminal_shell_listening-18.webp" alt="Terminal: PowerShell (dark mode), listening"> | <img src="docs/screenshots/terminal_shell_answered-18.webp" alt="Terminal: PowerShell (dark mode), with an answer"> | <img src="docs/screenshots/terminal_shell_picker-18.webp" alt="Terminal: PowerShell (dark mode), file picker"> |
+| **Terminal: PowerShell (light mode)** | <img src="docs/screenshots/terminal_shell_light_listening-18.webp" alt="Terminal: PowerShell (light mode), listening"> | <img src="docs/screenshots/terminal_shell_light_answered-18.webp" alt="Terminal: PowerShell (light mode), with an answer"> | <img src="docs/screenshots/terminal_shell_light_picker-18.webp" alt="Terminal: PowerShell (light mode), file picker"> |
 
 </details>
 
 <details>
 <summary><b>Settings screenshots:</b> Material, Neural, Terminal</summary>
 
-![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-15.webp)
+![Settings: Appearance and Bubble in three setups](docs/screenshots/appearance-19.webp)
 
 </details>
 
 ## Features
 
 - **Voice:** speak or type, and hear the answer in its own language. Gemini's own voice takes a moment to start, so for faster spoken answers use [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) (preferred). Other text-to-speech apps work too, like [BYD Destroyer Voice](https://github.com/darkfakinaway69/BYD-Destroyer-Voice), which comes with a GLaDOS voice, or [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/).
-- **Wake word:** "Hi BYD" (also "Hello BYD" and "Hey BYD") or "Hey Jarvis", or [make your own](https://github.com/darkfakinaway69/livekit-wakeword-maker).
+- **Wake word:** "Hey BYD" (also "Hi BYD" and "Hello BYD") or "Hey Jarvis", or [make your own](https://github.com/darkfakinaway69/livekit-wakeword-maker).
 - **Personalities**: Default, Formal, Friend, Stoic, JARVIS, GLaDOS, Loyal Servant, Annoyed, Noir Detective, Pirate or Brainrot. Pick one in **Settings → Personality**.
 - **Pronouns**: JARVIS, Formal and Loyal Servant can call you by a title. With one of them picked, set she/her, he/him or they/them in **Settings → Pronouns**; when it isn't set, nothing is assumed.
 - **Styles:** Neural, Material and Terminal, in many colors.
 - **Bubble and widgets:** open it from any screen or from the home screen.
 - **Steering wheel button:** single press, double press or hold.
-- **Music controls**: pause, resume, next, previous, and "What song is this?". The song's name needs a patched music app or the optional ADB access (**Settings → BYD → Music**).
+- **Music controls**: pause, resume, next, previous, and "What song is this?". The song's name needs a patched music app or the optional ADB access (**Settings → Setup → Permissions**).
 - **Weather**: by [Open-Meteo](https://open-meteo.com/), city names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Your position, rounded to about 1 km, is only sent when you ask for the weather where you are.
 - **Rust core:** from version 1.1.21, the app is made with [Rust](https://www.rust-lang.org/) as its core, with Kotlin on top for the screens.
 - **Languages:** English, Español, Русский, 简体中文, Português (Brasil), ไทย, Bahasa Indonesia.
@@ -92,7 +92,7 @@ All optional.
 | For | Get |
 |---|---|
 | Climate by voice | [BYD Destroyer Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) |
-| Photos and videos by voice | [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) |
+| Photos and videos by voice | [BYD Destroyer Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes them by itself. Without it, the device's own camera opens and you press the button |
 | Navigate home or to work | [Google Maps patches](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) |
 | Songs in the background | [YouTube Music and Spotify patches](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) with **Assistant autoplay** |
 | A better voice | [Google TTS Morphe](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) (preferred), [BYD Destroyer Voice](https://github.com/darkfakinaway69/BYD-Destroyer-Voice) or [SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/) |
